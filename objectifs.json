@@ -1,0 +1,1286 @@
+﻿[
+    {
+        "title":  "Forger la Masse, l\u0027arme la plus dévastatrice du jeu",
+        "category":  "Combat \u0026 quête d\u0027objet",
+        "novelty":  "La Masse est l\u0027arme la plus puissante ajoutée au jeu depuis des années : elle inflige des dégâts proportionnels à ta hauteur de chute. C\u0027est un tout nouveau style de combat (sauter pour écraser) que ton ancien monde n\u0027a jamais connu, et l\u0027obtenir demande une vraie expédition. Objectif parfait pour relancer une boucle de jeu motivante.",
+        "difficulty":  "Avancé",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "100% disponible sur Bedrock/PS5, recettes et mécaniques identiques à Java. La Masse se craft dans n\u0027importe quelle grille (même l\u0027inventaire 2x2), pas besoin d\u0027établi. Vérifié : Cœur Lourd 7,5% par coffre-fort sinistre.",
+        "steps":  [
+                      "Trouve une Chambre des Épreuves : elle génère sous terre, souvent autour de la couche Y=-30, repérable aux blocs de cuivre taillé et de tuf taillé ; explore les grottes profondes ou creuse à cette altitude.",
+                      "Repère un générateur d\u0027épreuve qui invoque une Brise (Breeze) : bats-la, elle lâche des tiges de brise. Une tige de brise est nécessaire pour la Masse.",
+                      "Pour obtenir un Cœur Lourd (Heavy Core), il faut des coffres-forts SINISTRES (ominous vaults). Bois une fiole sinistre (Ominous Bottle) près de la chambre pour gagner le présage : les générateurs deviennent sinistres et lâchent des clés sinistres.",
+                      "Ouvre les coffres-forts sinistres avec les clés sinistres jusqu\u0027à obtenir un Cœur Lourd (environ 7,5% de chance par coffre, donc sois patient et fais plusieurs coffres).",
+                      "Place le Cœur Lourd au-dessus d\u0027une tige de brise dans la grille de craft (même colonne) : ta Masse est prête.",
+                      "Entraîne-toi : grimpe sur un bloc, saute et frappe un mob à l\u0027atterrissage pour déclencher l\u0027attaque écrasante (les dégâts de chute sont entièrement annulés tant que tu touches une cible)."
+                  ],
+        "tip":  "Enchante la Masse avec Densité (plus tu tombes de haut, plus tu cognes) et ajoute Souffle de Vent (Wind Burst), qui te relance automatiquement en l\u0027air après chaque écrasement réussi pour enchaîner les attaques. Attention : Densité, Brèche, Châtiment et Fléau des arthropodes sont mutuellement exclusifs (un seul à la fois). Une élytre rend l\u0027arme quasi sans risque en chute libre.",
+        "reward":  "L\u0027arme la plus puissante du jeu, capable de tuer la plupart des mobs en un coup et d\u0027infliger de gros dégâts en PvP, plus la fierté d\u0027avoir bouclé un donjon de combat complet."
+    },
+    {
+        "title":  "Vider une Chambre des Épreuves de fond en comble",
+        "category":  "Donjon \u0026 exploration",
+        "novelty":  "C\u0027est carrément un nouveau type de structure : un donjon de combat à salles générées procéduralement, avec un système de clés et de coffres-forts inédit. Ton ancien monde n\u0027en contient probablement aucune (elles n\u0027apparaissent que dans les chunks neufs), donc c\u0027est une raison concrète d\u0027aller explorer du terrain frais.",
+        "difficulty":  "Moyen",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "Entièrement disponible sur Bedrock/PS5. Le système de générateurs d\u0027épreuve, clés et coffres-forts fonctionne pareil que sur Java.",
+        "steps":  [
+                      "Pars explorer une zone jamais visitée de ta carte (les structures n\u0027apparaissent que dans les nouveaux chunks générés).",
+                      "Descends vers Y=-20 à Y=-40 et cherche les murs en cuivre taillé caractéristiques ; tu peux suivre les grands réseaux de grottes.",
+                      "Affronte chaque générateur d\u0027épreuve : il invoque des vagues de mobs, puis lâche une clé d\u0027épreuve une fois nettoyé.",
+                      "Utilise les clés sur les coffres-forts (vaults) ornés : chaque coffre donne un butin que tu ne trouves nulle part ailleurs (charges de vent, disques, émeraudes, équipement enchanté).",
+                      "Garde un œil sur les pièges à flèches et les zones avec lave : avance prudemment et bloque les lignes de vue des squelettes.",
+                      "Repère les Brises et prépare une fiole sinistre pour, plus tard, la quête de la Masse (coffres-forts sinistres)."
+                  ],
+        "tip":  "Apporte des seaux d\u0027eau et des blocs pour neutraliser les pièges et combler les fosses : les chambres sont conçues pour te faire tomber. Les charges de vent (Wind Charge) récupérées te servent à te propulser en plein saut.",
+        "reward":  "Du butin exclusif (charges de vent, disques, armures enchantées), de l\u0027XP en pagaille et la matière première pour la Masse."
+    },
+    {
+        "title":  "Apprivoiser un Ghast Joyeux et voler à 4 joueurs",
+        "category":  "Monture \u0026 exploration aérienne",
+        "novelty":  "C\u0027est la nouveauté la plus marquante de 2025 : une monture VOLANTE qui transporte jusqu\u0027à 4 joueurs. Rien de comparable n\u0027existait avant (l\u0027élytre c\u0027est du planage solo). Élever un bébé ghast à partir d\u0027un bloc, c\u0027est une mécanique totalement neuve et adorable qui va relancer ton envie d\u0027explorer le ciel.",
+        "difficulty":  "Moyen",
+        "version":  "1.21.90 Chase the Skies (juin 2025)",
+        "bedrockNote":  "Disponible sur Bedrock/PS5 depuis Chase the Skies (17 juin 2025, Bedrock 1.21.90). Assure-toi que ta PS5 a la dernière mise à jour.",
+        "steps":  [
+                      "Va dans le Nether, dans une vallée de sable des âmes, et cherche un Ghast Desséché (Dried Ghast) dans les fossiles du Nether. Sinon, crafte-le avec 1 sable des âmes + 8 larmes de ghast.",
+                      "Ramène le Ghast Desséché dans l\u0027Overworld et place-le, puis immerge-le dans l\u0027eau (waterlog) : il s\u0027hydrate par étapes en ~20 minutes (3 changements d\u0027état).",
+                      "Une fois hydraté, le bloc se transforme en Ghastling (bébé). Nourris-le avec des boules de neige pour accélérer sa croissance jusqu\u0027à l\u0027âge adulte.",
+                      "Crafte un Harnais avec 3 cuirs + 2 verres + 1 laine (la couleur de la laine définit la couleur du harnais).",
+                      "Équipe le harnais sur le Ghast Joyeux adulte, puis monte dessus et pilote-le comme un dirigeable.",
+                      "Invite jusqu\u0027à 3 amis à monter avec toi : on peut être 4 à voler ensemble."
+                  ],
+        "tip":  "Garde des boules de neige sur toi pour nourrir et soigner ta monture. Le Ghast Joyeux est passif et stable : idéal pour construire en hauteur et transporter du matériel à plusieurs.",
+        "reward":  "Une plateforme volante stable pour 4 joueurs, parfaite pour construire en hauteur, explorer et transporter du matériel : une toute nouvelle façon de vivre ton monde."
+    },
+    {
+        "title":  "Activer Vibrant Visuals pour redécouvrir ton monde",
+        "category":  "Visuel \u0026 ambiance",
+        "novelty":  "C\u0027est LA raison de relancer un ancien monde : un mode graphique officiel (ombres nettes, lumière directionnelle, reflets de l\u0027eau, textures émissives) qui transforme totalement l\u0027ambiance sans installer le moindre mod. Tes anciennes constructions vont avoir un coup de jeune spectaculaire.",
+        "difficulty":  "Facile",
+        "version":  "1.21.90 Chase the Skies (juin 2025)",
+        "bedrockNote":  "Fonctionnalité EXCLUSIVE à Bedrock (donc PS5 incluse), pas à Java. Ajoutée avec Chase the Skies (1.21.90). Si l\u0027option n\u0027apparaît pas, vérifie que ton jeu est à jour et regarde dans Paramètres \u003e Vidéo/Graphismes.",
+        "steps":  [
+                      "Mets ton Minecraft Bedrock complètement à jour sur PS5 (version 1.21.90 ou plus).",
+                      "Ouvre les Paramètres, va dans l\u0027onglet Vidéo / Graphismes.",
+                      "Active l\u0027option Vibrant Visuals.",
+                      "Recharge ton monde de survie et fais le tour de tes bâtiments existants à différentes heures (lever et coucher de soleil).",
+                      "Descends dans une grotte ou place des blocs lumineux pour voir l\u0027éclairage directionnel et les textures émissives.",
+                      "Compare avant/après : ajuste tes sources de lumière, car les ombres changent complètement le rendu de tes pièces."
+                  ],
+        "tip":  "Combine Vibrant Visuals avec de l\u0027eau et des blocs émissifs (lanternes, cuivre, cristaux d\u0027améthyste) : les reflets et les jeux de lumière de l\u0027eau donnent un rendu proche d\u0027un shader, gratuitement.",
+        "reward":  "Un monde visuellement transformé qui donne instantanément envie de rejouer et de reconstruire avec une nouvelle direction artistique."
+    },
+    {
+        "title":  "Lancer l\u0027archéologie et exposer une poterie décorée",
+        "category":  "Collection \u0026 déco",
+        "novelty":  "Tout un système de fouille (le pinceau, le sable et gravier suspects, les fragments de poterie) que ton ancien monde n\u0027a jamais exploité. C\u0027est une activité douce et gratifiante, façon chasse au trésor, qui change radicalement du minage classique et qui donne des objets purement décoratifs et collectionnables.",
+        "difficulty":  "Facile",
+        "version":  "1.20 Trails \u0026 Tales",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Sur Bedrock le pinceau a 65 points de durabilité ; le brossage prend environ 4,8 secondes par bloc.",
+        "steps":  [
+                      "Crafte un Pinceau (Brush) avec 1 plume, 1 lingot de cuivre et 1 bâton.",
+                      "Cherche des blocs de sable suspect (ruines d\u0027océan chaud, temples du désert, puits du désert) ou de gravier suspect (ruines d\u0027océan froid, Ruines de Sentier).",
+                      "Brosse délicatement chaque bloc suspect (maintiens l\u0027action) sans le casser : au bout de ~4,8 secondes il révèle un objet (fragment de poterie, etc.).",
+                      "Collecte 4 fragments de poterie (ou briques) pour pouvoir crafter une Poterie Décorée.",
+                      "Assemble-les en losange dans la grille de craft : chaque face affiche le motif du fragment utilisé.",
+                      "Expose ta poterie chez toi : elle peut aussi servir de petit conteneur de stockage."
+                  ],
+        "tip":  "Les Ruines de Sentier (Trail Ruins, biomes froids/taïga) sont une excellente source : elles peuvent contenir des fragments rares, des trims d\u0027armure (Wayfinder, Host) et même le disque \u0027Relic\u0027, qu\u0027on ne trouve quasiment nulle part ailleurs.",
+        "reward":  "Des objets uniques (fragments, disque rare, trims), une déco narrative pour ta base et une activité relaxante qui renouvelle ta façon de jouer."
+    },
+    {
+        "title":  "Personnaliser ton armure avec des trims uniques",
+        "category":  "Customisation \u0026 identité visuelle",
+        "novelty":  "Les trims d\u0027armure (18 motifs combinables avec de nombreux matériaux) sont une couche de personnalisation cosmétique que beaucoup d\u0027anciens mondes n\u0027ont jamais touchée. Ça donne un but esthétique à l\u0027exploration : chaque structure cache un modèle différent, et ton armure devient unique.",
+        "difficulty":  "Moyen",
+        "version":  "1.20 Trails \u0026 Tales",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Sur Bedrock, certains trims se dupliquent avec plus de blocs qu\u0027en Java (ex : Tide/Marée avec briques de prismarine ou prismarine sombre, Dune avec grès lisse/taillé, Spire/Vrille avec piliers de purpur).",
+        "steps":  [
+                      "Récupère un modèle de forge (smithing template) dans une structure : Côte (Coast) dans les épaves (shipwrecks), Sentinelle (Sentry) dans les avant-postes de pillards, Vex dans les manoirs, Vrille (Spire) dans les cités de l\u0027End, Museau (Snout) dans les bastions du Nether, etc.",
+                      "Ouvre une Table de Forge (smithing table).",
+                      "Place le modèle de trim, puis la pièce d\u0027armure, puis le matériau de couleur (cuivre, or, redstone, lapis, améthyste, diamant, netherite...).",
+                      "Récupère ta pièce ornée et répète sur tout le set pour un look cohérent.",
+                      "Duplique un modèle rare en combinant le modèle + 7 diamants + 1 bloc du matériau d\u0027origine (ou les blocs spécifiques Bedrock).",
+                      "Mélange les couleurs/matériaux pour créer ta propre signature visuelle."
+                  ],
+        "tip":  "Le trim Côte (via les épaves) avec la combinaison cuivre + redstone donne des contrastes magnifiques sous Vibrant Visuals. Garde tes modèles dupliqués : le modèle d\u0027origine n\u0027est pas consommé quand tu appliques un trim, donc une seule copie suffit pour un set entier.",
+        "reward":  "Une armure entièrement personnalisée et unique, un objectif d\u0027exploration concret (chaque structure = un nouveau motif) et un vrai sentiment d\u0027identité de personnage."
+    },
+    {
+        "title":  "Ramener le Sniffer à la vie et faire pousser des fleurs disparues",
+        "category":  "Élevage \u0026 plantes rares",
+        "novelty":  "Le Sniffer est une espèce \u0027éteinte\u0027 ressuscitée, élue par les joueurs : c\u0027est un mob unique qui déterre des graines anciennes introuvables autrement (torchère et plante-cruche). Tout le cycle (œuf fossile -\u003e bébé -\u003e graines rares) est une boucle de jeu inédite et attachante.",
+        "difficulty":  "Moyen",
+        "version":  "1.20 Trails \u0026 Tales",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. CORRECTION importante : l\u0027œuf de sniffer ne se trouve QUE dans le SABLE SUSPECT des RUINES D\u0027OCÉAN CHAUD (warm ocean ruins), avec ~6,7% de chance par bloc. Ce n\u0027est pas dans le gravier des Ruines de Sentier.",
+        "steps":  [
+                      "Plonge sur des ruines d\u0027océan CHAUD (warm ocean ruins) avec une potion de respiration aquatique et un pinceau.",
+                      "Brosse le SABLE SUSPECT de ces ruines : c\u0027est l\u0027unique source d\u0027Œuf de Sniffer (~6,7% par bloc, donc fouille plusieurs ruines).",
+                      "Pose l\u0027œuf sur un bloc : il éclot en bébé sniffer (plus vite sur de la mousse, ~10 min, sinon ~20 min).",
+                      "Laisse le sniffer adulte renifler le sol (herbe/terre) : il déterre régulièrement des graines de Torchère (torchflower) et de Plante-cruche (pitcher pod).",
+                      "Plante les graines de torchère sur de la terre labourée, et la plante-cruche, pour obtenir des fleurs décoratives uniques.",
+                      "Nourris deux sniffers avec des graines de torchère pour les reproduire et obtenir un nouvel œuf."
+                  ],
+        "tip":  "Les graines de torchère servent aussi à reproduire les sniffers ET à fabriquer un colorant orange. Construis ton enclos sur de l\u0027herbe/terre : le sniffer ne déterre que sur ces blocs.",
+        "reward":  "Un mob rare et mignon, des plantes décoratives exclusives (torchère, plante-cruche) et une mini-économie d\u0027élevage à entretenir."
+    },
+    {
+        "title":  "Construire une ferme automatique avec le Crafteur",
+        "category":  "Redstone \u0026 automatisation",
+        "novelty":  "Le Crafteur (bloc d\u0027auto-craft) est une révolution pour Bedrock : pour la première fois, tu peux automatiser le CRAFT lui-même via la redstone, sans aucun mod. Ça ouvre des fermes entièrement automatiques (bâtons, papier, blocs compactés) impossibles avant. Énorme pour donner un objectif technique neuf à ton monde.",
+        "difficulty":  "Avancé",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Le Crafteur a une grille 3x3 avec des slots activables/désactivables et éjecte 1 objet quand il reçoit une impulsion de redstone.",
+        "steps":  [
+                      "Crafte un Crafteur (Crafter) avec 5 lingots de fer + 1 table de craft + 2 poussières de redstone + 1 distributeur (dropper). Disposition : 3 fers en haut, fer/table/fer au milieu, redstone/distributeur/redstone en bas.",
+                      "Choisis une recette simple pour débuter : par exemple bûches -\u003e planches, ou canne à sucre -\u003e papier, ou bambou -\u003e bâtons.",
+                      "Configure la grille du Crafteur en désactivant les slots inutiles (clique pour les griser) afin de fixer le motif de craft.",
+                      "Relie une source d\u0027objets (entonnoirs depuis un coffre ou une ferme existante) à l\u0027entrée du Crafteur.",
+                      "Envoie une impulsion de redstone (comparateur ou horloge) pour déclencher un craft à chaque cycle.",
+                      "Récupère le résultat avec un entonnoir vers un coffre de stockage."
+                  ],
+        "tip":  "Couple le Crafteur à une ferme de bambou pour des bâtons infinis, ou à une ferme de canne à sucre pour du papier en continu. Un comparateur lisant un coffre permet de ne crafter que quand tu as assez de matière.",
+        "reward":  "Des fermes totalement automatiques (papier, bâtons, blocs compactés) qui tournent toutes seules : un nouveau pan \u0027ingénierie\u0027 de Minecraft débloqué sur ta console."
+    },
+    {
+        "title":  "Affronter le Creaking dans le Jardin Pâle",
+        "category":  "Biome \u0026 frisson",
+        "novelty":  "Le Jardin Pâle est un biome flippant récent avec un mob unique en son genre : le Creaking, qui ne bouge QUE quand tu ne le regardes pas (façon Ange Pleureur de Doctor Who). C\u0027est une mécanique de peur totalement neuve, et ce biome n\u0027existe pas dans ton ancien monde tant que tu n\u0027explores pas de nouveaux chunks.",
+        "difficulty":  "Moyen",
+        "version":  "1.21.50 The Garden Awakens (déc. 2024)",
+        "bedrockNote":  "Disponible sur Bedrock/PS5 depuis The Garden Awakens (Bedrock 1.21.50). Le biome ne génère que dans les chunks neufs : il faut explorer du terrain non découvert.",
+        "steps":  [
+                      "Explore des zones inexplorées (le Jardin Pâle apparaît au sein des forêts sombres) : reconnaissable à ses chênes pâles gris et sa mousse blanche.",
+                      "Repère un Cœur du Creaking (Creaking Heart) à l\u0027intérieur d\u0027un tronc de chêne pâle : c\u0027est lui qui génère le Creaking la nuit.",
+                      "La nuit, le Creaking apparaît : il s\u0027immobilise dès que tu le fixes du regard et se déplace dès que tu détournes les yeux.",
+                      "Pour le neutraliser durablement, casse le Cœur du Creaking (de jour, c\u0027est plus sûr) : c\u0027est la seule façon de l\u0027éliminer de façon permanente.",
+                      "Récolte les Fleurs-œil (Eyeblossom), la Résine et le bois de chêne pâle pour décorer.",
+                      "Construis dans ce bois pâle : il offre une palette grise unique idéale pour un thème gothique/hanté."
+                  ],
+        "tip":  "Garde toujours le Creaking dans ton champ de vision et recule lentement : tant que tu le regardes, il est figé. La Résine se transforme en briques de résine, un nouveau matériau orangé superbe sous Vibrant Visuals.",
+        "reward":  "Une expérience de survie tendue et originale, le bois pâle et la résine pour un set de construction inédit, et de quoi bâtir une zone à ambiance horrifique."
+    },
+    {
+        "title":  "Repeupler ta ferme avec les variantes d\u0027animaux régionales",
+        "category":  "Élevage \u0026 collection",
+        "novelty":  "Depuis Spring to Life (2025), cochons, vaches et poules ont des variantes chaude et froide (en plus de la version tempérée d\u0027origine) selon le biome, et les loups ont des variantes sonores différentes. Ton ancienne ferme est full \u0027tempérée\u0027 : aller chercher les variantes chaudes et froides est un objectif collection tout neuf et visuellement gratifiant.",
+        "difficulty":  "Facile",
+        "version":  "1.21.70 Spring to Life (Bedrock, mars 2025)",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Les variantes apparaissent dans les chunks neufs selon le climat du biome ; les animaux déjà nés dans ton monde restent en version d\u0027origine. Il y a 7 variantes sonores de loup au total (6 nouvelles + l\u0027originale).",
+        "steps":  [
+                      "Identifie les climats : froid (taïga, neige), tempéré (plaines, forêt), chaud (savane, désert, badlands).",
+                      "Voyage vers un biome CHAUD non exploré et capture (laisse ou appât avec leur nourriture) des cochons, vaches et poules : ils seront de la variante chaude.",
+                      "Fais de même dans un biome FROID pour les variantes froides.",
+                      "Ramène-les à ta base et reproduis-les pour fixer chaque variante dans ton cheptel.",
+                      "Adopte plusieurs loups : chacun reçoit une variante sonore aléatoire parmi les 7 ; collectionne les ambiances.",
+                      "Organise des enclos par région pour une ferme \u0027tour du monde\u0027."
+                  ],
+        "tip":  "Les variantes se transmettent à la reproduction selon les parents : croise deux variantes chaudes pour garantir des petits chauds. Profite du voyage pour ramasser les nouvelles plantes déco de Spring to Life (buisson de lucioles, fleur de cactus).",
+        "reward":  "Une ferme bien plus vivante et colorée, un objectif \u0027collectionner les combinaisons\u0027 et des loups aux ambiances variées qui donnent du caractère à ta meute."
+    },
+    {
+        "title":  "Décorer ta base avec les nouveaux blocs nature 2025",
+        "category":  "Construction \u0026 ambiance",
+        "novelty":  "Spring to Life a ajouté tout un kit de déco naturelle sous-exploité : buissons de lucioles (qui émettent des particules lumineuses la nuit), fleurs de cactus, fleurs sauvages, litière de feuilles, buissons. Ce sont des touches d\u0027ambiance gratuites qui vont rendre ton ancien terrain et ta base bien plus vivants, surtout combinés à Vibrant Visuals.",
+        "difficulty":  "Facile",
+        "version":  "1.21.70 Spring to Life (Bedrock, mars 2025)",
+        "bedrockNote":  "Entièrement disponible sur Bedrock/PS5. Ces blocs apparaissent dans les chunks neufs des biomes concernés ; explore un peu pour les récolter.",
+        "steps":  [
+                      "Récolte des Buissons de Lucioles dans les marais et près des rivières : ils produisent des particules de lucioles dès que la lumière est faible (niveau 13 ou moins).",
+                      "Ramasse des Fleurs de Cactus (sur les cactus en désert/badlands) : tu peux aussi les transformer en colorant.",
+                      "Récupère de la Litière de Feuilles, des Buissons et des Fleurs Sauvages dans les forêts et badlands boisés.",
+                      "Replante les buissons de lucioles autour de ta base et le long des chemins pour un éclairage d\u0027ambiance vivant la nuit.",
+                      "Dispose la litière de feuilles au sol pour casser l\u0027uniformité de l\u0027herbe et donner un effet sous-bois.",
+                      "Crée un parterre de fleurs sauvages et de fleurs de cactus pour un jardin coloré."
+                  ],
+        "tip":  "La litière de feuilles peut être posée en plusieurs couches pour un sol naturel non répétitif. Les buissons de lucioles donnent une ambiance magique la nuit sans consommer de torche : parfait autour d\u0027un point d\u0027eau.",
+        "reward":  "Une base et un terrain bien plus immersifs et vivants, un éclairage d\u0027ambiance gratuit la nuit, et de quoi renouveler complètement ton style de déco extérieure."
+    },
+    {
+        "title":  "Maîtriser le vol au sol avec les Charges de Vent",
+        "category":  "Mobilité \u0026 technique",
+        "novelty":  "Les Charges de Vent (Wind Charge) sont un objet projectile inédit qui te propulse en l\u0027air quand tu les lances à tes pieds : c\u0027est une toute nouvelle mécanique de mobilité (saut boosté, \u0027rocket jump\u0027 à la Minecraft) que ton ancien monde ne connaît pas. Couplée à la Masse ou à l\u0027élytre, elle change ta façon de te déplacer et de combattre.",
+        "difficulty":  "Moyen",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Les Charges de Vent tombent des Brises (Breeze) et se trouvent dans les coffres-forts des Chambres des Épreuves. On peut aussi en crafter 4 à partir d\u0027une tige de brise.",
+        "steps":  [
+                      "Récupère des Charges de Vent en battant des Brises dans une Chambre des Épreuves, ou dans les coffres-forts (vaults), ou en craftant une tige de brise en 4 charges.",
+                      "Équipe-les et lance-en une à tes pieds en sautant : le souffle te propulse vers le haut.",
+                      "Entraîne-toi à enchaîner saut + lancer pour franchir des murs ou atteindre des hauteurs sans échelle.",
+                      "Combine avec une élytre : lance une charge pour reprendre un peu d\u0027élan/d\u0027altitude.",
+                      "Associe-les à la Masse : propulse-toi en l\u0027air puis retombe en attaque écrasante pour des dégâts maximaux.",
+                      "Garde-en dans une case d\u0027accès rapide pour t\u0027en servir comme outil de fuite en combat."
+                  ],
+        "tip":  "L\u0027enchantement Souffle de Vent (Wind Burst) sur la Masse génère automatiquement une poussée de vent qui te relance en l\u0027air à chaque écrasement réussi : tu peux ainsi enchaîner les attaques aériennes. Attention aux dégâts de chute si tu rates la cible (les dégâts ne sont annulés que si tu touches).",
+        "reward":  "Une mobilité verticale totalement nouvelle (escalade rapide, esquive) et un combo dévastateur avec la Masse."
+    },
+    {
+        "title":  "Monter une expédition désert/océan pour les structures à fouiller",
+        "category":  "Exploration thématique",
+        "novelty":  "Trails \u0026 Tales a enrichi les anciennes structures (temples du désert, ruines d\u0027océan) avec des salles et blocs suspects à fouiller, et a ajouté les Ruines de Sentier. Transformer une simple exploration en \u0027expédition d\u0027archéologue\u0027 donne un fil rouge motivant à plusieurs sessions, là où tu pillais juste des coffres avant.",
+        "difficulty":  "Moyen",
+        "version":  "1.20 Trails \u0026 Tales",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Les nouvelles salles de sable suspect (temples du désert) et les Ruines de Sentier ne se génèrent que dans les chunks neufs.",
+        "steps":  [
+                      "Prépare un kit d\u0027explorateur : plusieurs pinceaux (ils s\u0027usent vite, 65 d\u0027usure sur Bedrock), nourriture, bateaux pour l\u0027océan, et coffres de stockage.",
+                      "Cible un nouveau désert pour les temples du désert (sable suspect dans une salle cachée sous la structure) et les puits du désert.",
+                      "Plonge sur des ruines d\u0027océan (chaud = sable suspect, dont l\u0027œuf de sniffer ; froid = gravier suspect) avec une potion de respiration aquatique.",
+                      "Cherche des Ruines de Sentier dans les biomes froids/taïga : ce sont les plus riches en archéologie (fragments rares, trims, disque Relic).",
+                      "Fouille méthodiquement chaque bloc suspect au pinceau sans le casser, en notant les fragments collectionnés.",
+                      "Centralise ton butin et crée une \u0027salle musée\u0027 chez toi avec poteries décorées et objets trouvés."
+                  ],
+        "tip":  "Sous chaque temple du désert se cache une salle secrète avec du sable suspect (différente du piège TNT classique) : creuse sous le sol central. Apporte de la pierre lumineuse pour éclairer les ruines d\u0027océan et éviter les noyés.",
+        "reward":  "Une collection de fragments, trims et objets rares, une salle musée à montrer, et un véritable objectif narratif qui structure plusieurs sessions de jeu."
+    },
+    {
+        "title":  "Monte ta première station d\u0027alchimie complète",
+        "category":  "Potions / Alchimie",
+        "novelty":  "Beaucoup de joueurs survie passent des centaines d\u0027heures sans jamais brasser une seule potion : ils combattent et minent en armure nue. Construire un vrai labo transforme radicalement ta façon de jouer — chaque expédition devient une décision tactique au lieu de la même routine.",
+        "difficulty":  "Moyen",
+        "version":  "Classique",
+        "bedrockNote":  "100% disponible sur Bedrock/PS5. Bonus exclusif Bedrock : tu peux fabriquer des flèches tipées en utilisant une flèche directement sur un chaudron rempli de potion (jusqu\u0027à ~21 flèches par chaudron plein) — bien plus rentable que la méthode des potions persistantes (lingering), qui est la seule façon de faire des flèches tipées en Java.",
+        "steps":  [
+                      "Tue quelques Blazes dans une forteresse du Nether pour récupérer des bâtons de Blaze : 1 bâton + 3 pierres (ou blackstone) = l\u0027alambic, les autres bâtons se transforment en poudre de Blaze (le carburant).",
+                      "Plante des verrues du Nether (trouvées dans les forteresses et les bastions) sur du sable des âmes chez toi pour une réserve infinie.",
+                      "Remplis 3 fioles d\u0027eau, brasse la verrue du Nether dessus = Potion étrange (la base de presque tout).",
+                      "Ajoute un ingrédient d\u0027effet : melon scintillant = Soin, sucre = Vitesse, larme de Ghast = Régénération, œil d\u0027araignée fermenté = potions négatives à jeter sur l\u0027ennemi.",
+                      "Mémorise les 3 modificateurs : Redstone = durée plus longue, Pierre lumineuse (glowstone) = effet plus fort, Poudre à canon = version jetable (splash)."
+                  ],
+        "tip":  "Garde toujours une réserve de potions de Faiblesse jetables : c\u0027est l\u0027ingrédient n°1 pour soigner les villageois-zombies plus tard (voir l\u0027objectif commerce).",
+        "reward":  "Soin, Force, Résistance au feu, Vision nocturne, Respiration aquatique : tu deviens infiniment plus dur à tuer et tu peux affronter des zones que tu évitais (lave, océans, combats de boss)."
+    },
+    {
+        "title":  "Forge la Masse et son combo aérien",
+        "category":  "Enchantements avancés / Combat",
+        "novelty":  "L\u0027arme la plus récente du jeu, et la plus sous-utilisée par les anciens joueurs qui restent fidèles à l\u0027épée en diamant. La Masse change complètement le combat : tu attaques en tombant et tu enchaînes des sauts. C\u0027est l\u0027objectif endgame le plus fun ajouté depuis des années.",
+        "difficulty":  "Avancé",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Avantage Bedrock : il n\u0027y a PAS de temps de recharge d\u0027attaque, donc tu peux spammer la Masse — confirmé par le wiki (attaque normale à 6 de dégâts, sans cooldown).",
+        "steps":  [
+                      "Trouve une Chambre des Épreuves (souterraines, au niveau de la pierre profonde, repérables aux blocs de cuivre/tuf) et termine des épreuves pour ouvrir des coffres-forts (vaults) avec une clé d\u0027épreuve.",
+                      "Récupère un Cœur Lourd (heavy core) dans un coffre-fort ominous + un bâton de Breeze (lâché par les Breeze) puis assemble-les (Cœur Lourd au-dessus du bâton) = la Masse.",
+                      "Enchante-la : Densité (plus de dégâts par bloc de chute), OU Brèche (Breach, ignore une partie de l\u0027armure) — les deux sont incompatibles, choisis selon ton style.",
+                      "Ajoute Rafale de Vent (Wind Burst) : après un coup d\u0027écrasement réussi, tu es propulsé en l\u0027air, prêt à retomber pour un nouveau smash.",
+                      "Entraîne-toi : tombe d\u0027au moins 1,5 bloc avant de frapper pour déclencher le coup d\u0027écrasement (plus tu tombes de haut, plus les dégâts montent, et tu n\u0027encaisses aucun dégât de chute)."
+                  ],
+        "tip":  "Combine Rafale de Vent + Densité : tu rebondis en l\u0027air à chaque coup d\u0027écrasement et tu enchaînes des smashs sans toucher le sol — c\u0027est aussi un excellent moyen de déplacement vertical.",
+        "reward":  "L\u0027arme la plus puissante du jeu (one-shot possible avec assez de hauteur), une mobilité aérienne inédite, et une raison de retourner sous terre."
+    },
+    {
+        "title":  "Affronte une Épreuve Ominous (mode difficile des Chambres)",
+        "category":  "Aventure / Loot",
+        "novelty":  "Même les joueurs qui ont visité une Chambre des Épreuves ignorent souvent qu\u0027on peut la passer en mode \u0027corsé\u0027 pour un butin bien supérieur, grâce au système de Mauvais Présage et à la Fiole Ominous ajoutés en 1.21.",
+        "difficulty":  "Avancé",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. ATTENTION différence majeure : sur Bedrock, tuer un capitaine de pillards te donne TOUJOURS directement le Mauvais Présage (comportement classique), alors qu\u0027en Java 1.21 le capitaine lâche une Fiole Ominous à boire quand tu veux. Pour \u0027choisir le moment\u0027 sur Bedrock, récupère plutôt une Fiole Ominous dans les coffres-forts d\u0027une Chambre des Épreuves et bois-la au bon moment.",
+        "steps":  [
+                      "Procure-toi le Mauvais Présage : sur Bedrock, le plus simple est de tuer un capitaine de pillards (illageois avec bannière, aux avant-postes) — tu reçois le Présage directement. Variante : récupère une Fiole Ominous dans un coffre-fort d\u0027épreuve et garde-la pour la boire au moment voulu.",
+                      "Équipe-toi bien (potions + Masse/arme enchantée + armure) AVANT de déclencher le défi, car le présage a une durée limitée.",
+                      "Avec le présage actif, entre dans une Chambre des Épreuves et approche un trial spawner : ton Mauvais Présage devient Présage d\u0027Épreuve et le spawner devient ominous (mobs équipés, potions qui pleuvent).",
+                      "Survis à la vague renforcée pour obtenir une clé ominous.",
+                      "Cherche un coffre-fort ominous (plus rare, bleuté) et ouvre-le avec la clé ominous pour le gros lot."
+                  ],
+        "tip":  "Le Présage d\u0027Épreuve dure 15 min par niveau de Mauvais Présage : déclenche le défi peu après l\u0027avoir obtenu, pas trop tôt. Apporte des potions de Régénération et de la nourriture en or.",
+        "reward":  "Armures à liserés rares (liseré Flow/Guard), des disques de musique, des charges de vent, des Fioles Ominous supplémentaires, et un vrai défi de combat."
+    },
+    {
+        "title":  "Automatise une ressource avec le Crafter (redstone utile)",
+        "category":  "Redstone utile / Automatisation",
+        "novelty":  "La redstone fait peur à beaucoup de joueurs survie. Le Crafter (table d\u0027artisanat automatique) est une excellente porte d\u0027entrée : un seul bloc + une horloge simple, et tu fabriques en masse sans rien faire. C\u0027est de la redstone vraiment utile, pas un circuit décoratif.",
+        "difficulty":  "Moyen",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "Le Crafter est pleinement disponible sur Bedrock/PS5 (sorti avec 1.21).",
+        "steps":  [
+                      "Fabrique le Crafter : 5 lingots de fer + 1 table d\u0027artisanat + 2 redstone + 1 distributeur (dropper), disposés selon la recette (3 fers en haut ; fer-table-fer au milieu ; redstone-dropper-redstone en bas).",
+                      "Ouvre-le, place une recette dedans (ex : 3 cannes à sucre = papier) et désactive les cases que tu ne veux pas remplir en cliquant dessus (verrouillage des slots).",
+                      "Place un entonnoir au-dessus pour amener les ingrédients depuis un coffre, et un entonnoir sous la sortie pour récupérer le résultat.",
+                      "Crée une horloge redstone simple (par exemple deux répéteurs en boucle) pour envoyer une impulsion régulière au Crafter.",
+                      "Relie l\u0027horloge au Crafter : il fabrique automatiquement tant qu\u0027il reçoit une impulsion et qu\u0027il est alimenté en ingrédients."
+                  ],
+        "tip":  "Branche le Crafter sur une ferme existante (canne à sucre, bambou) : tu transformes une récolte brute en objet fini (papier, bâtons, blocs de combustible) sans jamais ouvrir une table.",
+        "reward":  "Fusées de feu d\u0027artifice, papier, blocs compactés, munitions… produits en boucle pendant que tu fais autre chose. C\u0027est ton premier pas vers les vraies usines."
+    },
+    {
+        "title":  "Soigne un villageois-zombie pour des prix dérisoires",
+        "category":  "Commerce villageois",
+        "novelty":  "Le commerce, la plupart des joueurs s\u0027arrêtent au troc basique. Soigner un villageois-zombie débloque les réductions les PLUS profondes du jeu — Réparation (Mending) à 1 émeraude. C\u0027est l\u0027astuce économique qui change tout et que peu osent tenter.",
+        "difficulty":  "Moyen",
+        "version":  "Classique",
+        "bedrockNote":  "Fonctionne sur Bedrock/PS5. Sur Bedrock, le villageois soigné applique une grosse réduction permanente sur SES trades, ET les autres villageois dans un cube de 16 blocs autour reçoivent une petite réduction (jusqu\u0027à un certain plafond selon le nombre de villageois soignés à proximité). Soigner plusieurs villageois différents reste plus efficace que de re-zombifier le même en boucle.",
+        "steps":  [
+                      "Brasse une potion de Faiblesse jetable (Potion étrange + œil d\u0027araignée fermenté, puis poudre à canon) et garde une pomme d\u0027or normale (pas enchantée).",
+                      "Trouve un villageois-zombie (ils apparaissent la nuit, parfois dans les villages) et enferme-le dans un trou sécurisé pour ne pas le perdre.",
+                      "Jette la potion de Faiblesse sur lui, puis utilise la pomme d\u0027or dessus : il tremble en rouge, la guérison prend quelques minutes.",
+                      "Une fois redevenu villageois, donne-lui un métier (pose un pupitre pour un bibliothécaire, par ex) et commerce.",
+                      "Profite des prix cassés : Réparation, Fortune, Toucher de soie, etc. pour quasi rien."
+                  ],
+        "tip":  "Combine la guérison avec l\u0027effet Héros du Village (gagné en repoussant un raid) pour empiler les réductions et atteindre des prix planchers.",
+        "reward":  "Livres enchantés haut de gamme (Réparation, Fortune III, Infinité) à prix dérisoire — fini de farmer l\u0027expérience à la table d\u0027enchantement au hasard."
+    },
+    {
+        "title":  "Re-roll un bibliothécaire pour l\u0027enchantement parfait",
+        "category":  "Commerce villageois / Enchantements",
+        "novelty":  "Astuce que beaucoup ignorent : l\u0027enchantement d\u0027un bibliothécaire débutant n\u0027est PAS fixe. Tant qu\u0027il n\u0027a pas commercé une seule fois, casser/reposer son pupitre relance son offre. Tu peux \u0027pêcher\u0027 précisément la Réparation ou la Fortune.",
+        "difficulty":  "Facile",
+        "version":  "Classique",
+        "bedrockNote":  "Fonctionne sur Bedrock/PS5 : casse et repose le pupitre tant que le villageois n\u0027a pas verrouillé sa première transaction. Note Bedrock : le villageois est lié au biome de naissance, ce qui influence quels enchantements il peut proposer.",
+        "steps":  [
+                      "Capture un villageois sans métier (chômeur) dans une petite pièce sécurisée.",
+                      "Pose un pupitre à côté : il devient bibliothécaire et propose un livre enchanté aléatoire.",
+                      "Si ce n\u0027est pas l\u0027enchantement voulu, casse le pupitre puis repose-le : l\u0027offre se relance.",
+                      "Répète jusqu\u0027à obtenir l\u0027enchantement souhaité (la Réparation peut demander beaucoup d\u0027essais, sois patient).",
+                      "Quand c\u0027est bon, commerce UNE fois pour verrouiller définitivement l\u0027offre."
+                  ],
+        "tip":  "Monte ensuite le bibliothécaire en niveau (en commerçant) pour débloquer d\u0027autres offres — un même villageois peut finir par vendre plusieurs livres premium.",
+        "reward":  "Une \u0027machine à enchantements\u0027 sur mesure : tu choisis exactement les livres dont tu as besoin, sans dépendre du hasard de la table."
+    },
+    {
+        "title":  "Cartographie ta région et balise-la avec des bannières",
+        "category":  "Cartes / Exploration",
+        "novelty":  "La carte, presque personne ne l\u0027exploite vraiment : on la garde dans un coffre. La transformer en mur-carte géant et y poser des marqueurs-bannières nommés donne un GPS visuel de ton monde et redonne le goût d\u0027explorer.",
+        "difficulty":  "Facile",
+        "version":  "Classique",
+        "bedrockNote":  "Sur Bedrock/PS5, la table de cartographie peut aussi créer des cartes vierges et renommer/agrandir les cartes. Tu peux fabriquer une carte sans boussole (sans marqueur de position) puis ajouter la fonction plus tard.",
+        "steps":  [
+                      "Fabrique une carte (8 papiers + 1 boussole) et agrandis-la à la table de cartographie (jusqu\u0027à 4 niveaux d\u0027agrandissement) pour couvrir une grande zone.",
+                      "Parcours physiquement le terrain la carte en main pour la remplir : elle ne se dessine que là où tu vas.",
+                      "Pose une bannière personnalisée à un lieu clé, puis utilise ta carte dessus : un marqueur de la couleur de la bannière apparaît (et son nom si tu l\u0027as nommée à l\u0027enclume).",
+                      "Clone la carte à la table (carte + carte vierge) pour donner une copie synchronisée à un ami : vous apparaissez tous les deux dessus.",
+                      "Assemble plusieurs cartes agrandies identiques dans des cadres pour faire un mur-carte panoramique chez toi."
+                  ],
+        "tip":  "Crée une carte \u0027verrouillée\u0027 à la table avant de bâtir une grande construction : elle fige l\u0027état du terrain, parfait pour un avant/après.",
+        "reward":  "Un vrai système de navigation et de balisage (avant-postes, fermes, biomes rares), un mur décoratif impressionnant, et la motivation d\u0027aller remplir les zones blanches."
+    },
+    {
+        "title":  "Achète une carte au trésor et pille un Manoir",
+        "category":  "Cartes / Aventure",
+        "novelty":  "Les cartes d\u0027explorateur achetées aux cartographes mènent à des structures que beaucoup n\u0027ont jamais vues : Manoir des bois et Monument océanique. Un objectif d\u0027exploration clé en main avec du loot unique (totem).",
+        "difficulty":  "Avancé",
+        "version":  "Classique",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Sur Bedrock, la carte d\u0027explorateur pointe vers la structure correspondante la plus PROCHE. Le cartographe de haut niveau vend la carte du Manoir des bois.",
+        "steps":  [
+                      "Trouve ou crée un cartographe (pose une table de cartographie près d\u0027un villageois chômeur) et fais-le monter en niveau en commerçant.",
+                      "Achète la carte d\u0027explorateur des bois (Manoir) ou de l\u0027océan (Monument).",
+                      "Suis la carte : l\u0027icône blanche te représente, le marqueur indique la structure — voyage jusqu\u0027à ce que les deux se rejoignent.",
+                      "Pour le Manoir : prépare-toi aux Évocateurs (qui invoquent des Vexes) et aux Vindicateurs — apporte potions et bouclier.",
+                      "Tue un Évocateur pour obtenir un Totem d\u0027immortalité, et fouille les pièces secrètes pour des trésors uniques."
+                  ],
+        "tip":  "Le Totem d\u0027immortalité te ramène à la vie une fois si tu le tiens en main au moment de mourir : garde-en toujours un en main secondaire pour tes expéditions dangereuses.",
+        "reward":  "Totem d\u0027immortalité (revie automatique), butin rare, et la découverte de deux des structures les plus marquantes du jeu."
+    },
+    {
+        "title":  "Crée ton blason et drape ta base de bannières",
+        "category":  "Bannières / Décoration",
+        "novelty":  "Le métier à tisser et les bannières sont un système de personnalisation entier que la plupart des joueurs ignorent. Concevoir un emblème personnel et le décliner partout (base, boucliers, marqueurs de carte) donne une identité à ton monde.",
+        "difficulty":  "Facile",
+        "version":  "Classique",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Note Bedrock : la bannière ominous (celle des pillards) ne peut PAS être recréée au métier à tisser — c\u0027est un objet à part, obtenu sur les capitaines illageois. Les bannières normales se personnalisent librement.",
+        "steps":  [
+                      "Fabrique un métier à tisser (2 planches + 2 ficelles) et une bannière de base (6 laines + 1 bâton).",
+                      "Au métier, combine bannière + 1 teinture + 1 motif pour ajouter une couche de design ; empile jusqu\u0027à 6 couches pour un blason complexe.",
+                      "Récupère des motifs spéciaux (Crâne, Fleur, Globe, Crête/Mojang, Tisseur…) dans les coffres ou en les fabriquant — chacun débloque un visuel unique.",
+                      "Applique ton blason sur un bouclier (bouclier + bannière dans la table d\u0027artisanat) pour le porter au combat.",
+                      "Duplique ton design : bannière motivée + bannière vierge de même couleur = une copie identique, à décliner partout."
+                  ],
+        "tip":  "Place ta bannière personnalisée à tes avant-postes puis marque-la sur ta carte : elle devient à la fois un emblème ET un point GPS coloré nommé.",
+        "reward":  "Un emblème personnel unique, un bouclier blasonné au combat, et une base qui te ressemble vraiment."
+    },
+    {
+        "title":  "Va chercher le Marcheur Furtif dans une Cité Antique",
+        "category":  "Enchantements avancés / Exploration extrême",
+        "novelty":  "Swift Sneak (Marcheur Furtif) ne s\u0027obtient nulle part ailleurs que dans les coffres des Cités Antiques, gardées par le Warden. C\u0027est l\u0027un des enchantements les plus rares du jeu — un objectif endgame qui réintroduit la peur et la tension.",
+        "difficulty":  "Expert",
+        "version":  "Classique (1.19 The Wild)",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Swift Sneak est non-renouvelable (coffres de Cité Antique uniquement) et s\u0027applique UNIQUEMENT sur les jambières — donc aucun conflit avec les enchantements de bottes (Soul Speed, Frost Walker, Agilité aquatique).",
+        "steps":  [
+                      "Trouve un biome Deep Dark (très profond, sous Y=0) et localise une Cité Antique à ses structures sombres en sculk.",
+                      "Équipe-toi de laine pour couvrir les capteurs sculk et les shriekers (la laine étouffe le son) et déplace-toi accroupi en permanence.",
+                      "Évite ABSOLUMENT de déclencher 3 shriekers : cela invoque le Warden, quasi impossible à tuer — fuis ou distrais-le avec des projectiles.",
+                      "Fouille les coffres (surtout le coffre central caché) pour trouver un livre Swift Sneak (jusqu\u0027au niveau III).",
+                      "Applique-le sur tes jambières à l\u0027enclume."
+                  ],
+        "tip":  "Lance un projectile au LOIN : le Warden se dirige vers le dernier bruit, ce qui te crée une fenêtre pour piller et déguerpir. Une potion d\u0027Invisibilité + rester accroupi te rend quasi indétectable.",
+        "reward":  "Te déplacer accroupi à pleine vitesse (à Swift Sneak III, ta vitesse accroupie atteint ~75% de la marche normale), plus du loot exclusif (disque 5, échos en éclat pour le compas de récupération)."
+    },
+    {
+        "title":  "Soul Speed et Frost Walker : maîtrise tes déplacements",
+        "category":  "Enchantements avancés / Mobilité",
+        "novelty":  "Deux enchantements de bottes que presque personne n\u0027utilise alors qu\u0027ils transforment l\u0027exploration. Soul Speed te fait foncer dans le Nether, Frost Walker te fait marcher SUR l\u0027eau.",
+        "difficulty":  "Moyen",
+        "version":  "Classique",
+        "bedrockNote":  "Les deux sont disponibles sur Bedrock/PS5. Soul Speed s\u0027obtient UNIQUEMENT par le troc avec les Piglins, en tuant des Piglins, ou dans les coffres des bastions (pas à la table d\u0027enchantement). Frost Walker est un enchantement de trésor (livres, coffres) lui aussi indisponible à la table.",
+        "steps":  [
+                      "Pour Soul Speed : accumule des lingots d\u0027or, va dans le Nether et jette-les un par un aux Piglins pour troquer — tu peux recevoir un livre ou des bottes Soul Speed.",
+                      "Applique Soul Speed sur tes bottes : tu cours bien plus vite sur le sable et le sol des âmes (omniprésents au Nether).",
+                      "Pour Frost Walker : récupère le livre (troc/pêche/coffres) et pose-le sur d\u0027AUTRES bottes (Frost Walker et Soul Speed sont incompatibles sur la même paire).",
+                      "Avec Frost Walker II, marche sur n\u0027importe quelle étendue d\u0027eau : elle gèle sous tes pieds sur un large rayon.",
+                      "Garde deux paires de bottes selon le contexte : Soul Speed pour le Nether, Frost Walker pour les océans/lacs."
+                  ],
+        "tip":  "Frost Walker te permet de traverser un océan à pied sans bateau — pratique pour explorer la surface au-dessus des monuments océaniques.",
+        "reward":  "Vitesse décuplée au Nether et capacité de marcher sur l\u0027eau : tes expéditions deviennent rapides et spectaculaires."
+    },
+    {
+        "title":  "Explore le Jardin Pâle et affronte le Creaking",
+        "category":  "Aventure / Contenu récent",
+        "novelty":  "Le contenu le plus récent du jeu, que tu n\u0027as forcément jamais vu si tu reviens d\u0027une pause. Un biome flippant, un mob inédit qui ne bouge que quand tu ne le regardes pas, et un nouveau matériau (résine) pour les liserés d\u0027armure.",
+        "difficulty":  "Moyen",
+        "version":  "1.21.50 The Garden Awakens",
+        "bedrockNote":  "Disponible sur Bedrock/PS5 (sorti le 3 décembre 2024, version Bedrock 1.21.50). Tous les blocs (chêne pâle, mousse pâle, mousse suspendue) et la résine pour liseré d\u0027armure sont présents sur Bedrock.",
+        "steps":  [
+                      "Cherche un Jardin Pâle : un biome gris/blanc, couvert de mousse pâle, d\u0027arbres en chêne pâle et de fleurs Œilfleur (eyeblossom) qui s\u0027ouvrent la nuit.",
+                      "La nuit ou pendant un orage, repère un Cœur Creaking (creaking heart) dans un tronc de chêne pâle : c\u0027est lui qui fait apparaître le Creaking et le relie à lui.",
+                      "Affronte le Creaking : il ne bouge QUE quand tu ne le fixes pas, et il est invulnérable — pour t\u0027en débarrasser, détruis son Cœur Creaking, pas le mob.",
+                      "Frappe le Creaking : il libère des particules de résine qui te guident vers son Cœur Creaking.",
+                      "Récupère la résine, transforme-la en bloc/brique de résine, et utilise-la comme matériau de liseré d\u0027armure (armor trim) pour un look orange unique."
+                  ],
+        "tip":  "Le Creaking ne t\u0027attaque pas tant qu\u0027il reste dans ton champ de vision : recule en le fixant pour te dégager, puis fonce sur le Cœur Creaking pendant qu\u0027un coéquipier le regarde.",
+        "reward":  "Un nouveau matériau de construction (bois pâle, mousse suspendue déco), le liseré de résine, et le frisson d\u0027un mob d\u0027horreur inédit dans ta survie."
+    },
+    {
+        "title":  "Le Copper Golem : ton trieur sans redstone",
+        "category":  "Tri d\u0027objets / Automatisation",
+        "novelty":  "C\u0027est LA nouveauté de fin 2025 que la plupart des joueurs revenant n\u0027ont jamais vue : un mob qui trie tes coffres tout seul, sans une seule ligne de redstone. Si ton monde date d\u0027avant, tu n\u0027as jamais pu en faire un. C\u0027est le moyen le plus fun et le plus visuel de remettre de l\u0027ordre dans ton stockage et de t\u0027amuser à le regarder bosser.",
+        "difficulty":  "Facile",
+        "version":  "The Copper Age (Bedrock 1.21.111, 30 sept. 2025)",
+        "bedrockNote":  "Disponible et confirme sur Bedrock/PS5 depuis la maj The Copper Age (1.21.111). Le golem prend les objets dans un COFFRE DE CUIVRE et les depose dans les coffres en bois / coffres pieges alentour qui contiennent DEJA ce type d\u0027objet (il ignore tonneaux, entonnoirs, coffres de l\u0027Ender et wagons-coffres). Il cherche dans une zone de 65x17x65 centree sur lui et porte jusqu\u0027a 16 objets du meme type a la fois. Il peut atteindre les coffres jusqu\u0027a 1 bloc au-dessus et 2 blocs en dessous de lui.",
+        "steps":  [
+                      "Pose un bloc de cuivre (n\u0027importe quel stade d\u0027oxydation), puis place une citrouille sculptee (ou citrouille-lanterne) DESSUS en dernier : le golem apparait et le bloc de cuivre se transforme en coffre de cuivre.",
+                      "Place tout autour, au meme niveau (ou 1 bloc au-dessus / jusqu\u0027a 2 blocs en dessous), des coffres en bois ordinaires ou coffres pieges, accessibles directement.",
+                      "Amorce le tri : mets UN exemplaire de chaque type d\u0027objet dans le coffre cible voulu (le golem ne depose que dans un coffre contenant deja ce type d\u0027objet).",
+                      "Balance ton butin en vrac dans le coffre de cuivre et regarde-le trier.",
+                      "Cire le golem avec un rayon de miel pour bloquer l\u0027oxydation (sinon il s\u0027oxyde sur 4 paliers, ~7 jours in-game par palier, et finit en statue ; une hache enleve l\u0027oxydation et le reactive)."
+                  ],
+        "tip":  "Tu peux relier plusieurs coffres de cuivre : le golem va piocher dans n\u0027importe lequel a portee. Place le golem en hauteur centrale et entoure-le de coffres en bois sur 1 ou 2 niveaux (1 au-dessus, 2 en dessous) pour maximiser ce qu\u0027il atteint sans redstone.",
+        "reward":  "Stockage trie automatiquement, zero cablage, et un compagnon decoratif vivant dans ta base. Ideal comme point de chute des autres fermes."
+    },
+    {
+        "title":  "Le tri d\u0027objets redstone classique (entonnoirs)",
+        "category":  "Tri d\u0027objets / Redstone",
+        "novelty":  "Si tu n\u0027as jamais construit de vrai trieur a entonnoirs, c\u0027est le projet qui transforme un coffre en bazar en systeme modulaire qui grandit avec toi. Contrairement au Copper Golem, il est instantane et illimite en debit : parfait pour absorber le flux d\u0027une grosse ferme a mobs.",
+        "difficulty":  "Moyen",
+        "version":  "Classique",
+        "bedrockNote":  "Fonctionne sur Bedrock/PS5. Principe identique a Java : entonnoir filtre avec 1 gros stack de l\u0027objet voulu en slot 1 + 1 objet \u0027dechet\u0027 dans chacun des 4 autres slots, lecture par comparateur et verrouillage. Le layout redstone exact diffthe un peu de Java, suis un tuto Bedrock recent.",
+        "steps":  [
+                      "Construis un module : coffre du haut -\u003e entonnoir transporteur -\u003e au-dessus, l\u0027entonnoir-filtre qui pointe vers le coffre de sortie.",
+                      "Remplis le filtre : 1 stack complet de l\u0027objet a trier en slot 1, et 1 objet inutile (ex. 1 pierre) dans chacun des 4 slots restants pour qu\u0027aucun slot ne soit vide.",
+                      "Ajoute le comparateur + redstone qui verrouille l\u0027entonnoir-filtre quand il n\u0027a QUE le stack de reference (suivre un schema Bedrock pas a pas).",
+                      "Teste avec quelques objets, puis duplique le module en ligne pour chaque type a trier.",
+                      "Branche l\u0027entree sur une ferme (ferme a mobs, fer, etc.) pour un tri 100 % automatique."
+                  ],
+        "tip":  "Mets un coffre \u0027debordement\u0027 tout au bout de la ligne pour recuperer ce qui n\u0027a pas de filtre, et un coffre \u0027trop-plein\u0027 au-dessus de chaque sortie pour que ca ne se bouche pas quand un coffre est plein.",
+        "reward":  "Une vraie salle de stockage organisee et extensible, qui digere les drops de toutes tes autres fermes sans que tu ranges jamais a la main."
+    },
+    {
+        "title":  "Ferme a fer en pods de villageois",
+        "category":  "Ferme a ressources",
+        "novelty":  "Beaucoup de gens ont un vieux design Java qui ne marche pas bien sur Bedrock. La methode actuelle \u0027en pods\u0027 (plusieurs petites fermes espacees) est plus simple a depanner et bien plus fiable sur console. Du fer en illimite change radicalement ton rythme de jeu : rails, seaux, enclumes, blocs de fer a volonte.",
+        "difficulty":  "Moyen",
+        "version":  "Classique (mecaniques de village Bedrock)",
+        "bedrockNote":  "Sur Bedrock, le spawn de golem de fer repose sur la PANIQUE des villageois : il faut au moins 3 villageois qui paniquent ensemble (en voyant un zombie) pour declencher un golem. Les astuces Java de trappes/reveil en boucle marchent moins. Construis haut (vers Y 150+) ou a 80+ blocs de tout autre village pour eviter les parasitages et le spawn de golems en grotte.",
+        "steps":  [
+                      "Capture au moins 3 villageois et amene-les sur ta plateforme avec lits et stations de travail.",
+                      "Assure-toi qu\u0027ils ont acces aux lits la nuit et a leurs stations le jour (pour qu\u0027ils soient lies au village et reagissent).",
+                      "Place un zombie en securite derriere une vitre, bien visible des villageois : les voir paniquer en groupe declenche le spawn d\u0027un golem.",
+                      "Prevois une zone de spawn de golem juste a cote/sous les villageois (espace plein degage), puis fais tomber les golems dans une chute mortelle ou une chambre a lave, avec entonnoirs vers un coffre.",
+                      "Pour scaler : duplique ce pod 80+ blocs plus loin plutot que d\u0027agrandir un seul bloc."
+                  ],
+        "tip":  "Un seul zombie \u0027effrayeur\u0027 bien place derriere une vitre suffit pour tout le pod, et ne meurt jamais s\u0027il est a l\u0027ombre. Plusieurs petits pods espaces produisent plus qu\u0027une grosse ferme unique car chacun a son propre plafond de golems.",
+        "reward":  "Fer (et coquelicots) quasi illimites, sans miner : la base de toute industrialisation de ton monde."
+    },
+    {
+        "title":  "Ferme a mobs polyvalente (XP + butin)",
+        "category":  "Ferme a mobs / XP",
+        "novelty":  "Si ta seule source d\u0027XP c\u0027est miner, une vraie tour a mobs va doubler ton plaisir : montee d\u0027enchantement express, poudre a canon, os, fleches, cordes en continu. C\u0027est le classique fondateur que tout monde survie \u0027vivant\u0027 possede — relance completement l\u0027enchantement et le PvE.",
+        "difficulty":  "Moyen",
+        "version":  "Classique",
+        "bedrockNote":  "Fonctionne sur Bedrock/PS5. Important : sur Bedrock, le spawn depend fortement de la distance de simulation et de la suppression de toutes les autres zones de spawn proches (grottes eclairees/murees). L\u0027astuce Java des trappes sur plafond 2 blocs ne marche PAS sur Bedrock.",
+        "steps":  [
+                      "Choisis l\u0027emplacement : soit tres haut dans le ciel (le plus efficace, peu de grottes concurrentes), soit en murant/eclairant toutes les grottes dans un rayon de 128 blocs.",
+                      "Construis des plateformes de spawn sombres avec de l\u0027eau qui pousse les mobs vers un canal central.",
+                      "Ajoute une chute d\u0027une hauteur qui laisse les mobs a 1 coeur (pour 1 coup = XP), ou une noyade/lave si tu veux juste le butin.",
+                      "Place des entonnoirs sous la zone de mise a mort vers un coffre (ou ton trieur).",
+                      "Reste sur la plateforme AFK a la bonne hauteur pour activer le spawn, et frappe pour l\u0027XP."
+                  ],
+        "tip":  "Regle ta distance de simulation au max dans les options du monde : sur Bedrock c\u0027est le facteur n01 du debit. Et eclaire/mure vraiment toutes les grottes autour, sinon tes mobs spawnent ailleurs et ta ferme semble \u0027cassee\u0027.",
+        "reward":  "XP rapide pour enchanter et reparer, plus un flux constant de poudre, os, fleches, cordes et chair pourrie."
+    },
+    {
+        "title":  "Ferme a XP et souffles de vent via trial spawner de Breeze",
+        "category":  "Ferme a mobs / Chambres d\u0027epreuves",
+        "novelty":  "Les Breeze et les chambres d\u0027epreuves sont arrives en 2024 et enormement de joueurs n\u0027ont jamais farme un trial spawner. Une ferme a Breeze est ultra bon marche et te donne XP + tiges de breeze (qui se cassent en souffles de vent / wind charges) — un objet et une mecanique totalement nouveaux a integrer a ton monde.",
+        "difficulty":  "Moyen",
+        "version":  "1.21 Tricky Trials (Bedrock 1.21.0, juin 2024)",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Les chambres d\u0027epreuves ne generent que dans les chunks crees apres la 1.21 : explore une zone NEUVE de ton monde (salle de depart vers Y -40 a -20, gros du reste entre Y -20 et 0, couche deepslate). Les Breeze ne subissent pas de degats de chute : pas besoin de chute, baisse plutot le plafond a 1-2 blocs pour les coincer et les frapper facilement.",
+        "steps":  [
+                      "Pars explorer une region jamais visitee et trouve une chambre d\u0027epreuves (souvent pres des diamants).",
+                      "Repere un trial spawner de Breeze ; securise la salle et eclaire les alentours pour ne pas etre derange.",
+                      "Construis une petite enceinte (~9x9) autour du spawner avec un plafond bas pour empecher le Breeze de sauter et le rendre facile a frapper.",
+                      "Ajoute des entonnoirs vers un coffre pour recuperer les tiges de breeze (chaque tige se transforme en 4 souffles de vent au craft) et l\u0027XP des kills.",
+                      "Reste a portee d\u0027activation et tue les vagues ; le spawner se recharge tout seul."
+                  ],
+        "tip":  "Casse les tiges de breeze en wind charges : elles propulsent les entites (et toi-meme) — combine avec une masse (mace) pour des degats de chute enormes. C\u0027est une mecanique de combat neuve a experimenter.",
+        "reward":  "XP reguliere, tiges de breeze / souffles de vent (ressource neuve), et acces au combat moderne de Bedrock."
+    },
+    {
+        "title":  "Ferme a cles et coffres (vaults) en mode ominous",
+        "category":  "Chambres d\u0027epreuves / Butin",
+        "novelty":  "Le systeme de coffres-recompense (vaults) et de mauvais presage \u0027ominous\u0027 est une boucle de loot toute neuve depuis 2024. Au lieu de farmer du fer, tu farmes des CLES pour ouvrir des coffres remplis de butin de haute qualite — y compris le coeur lourd (heavy core) servant a fabriquer la masse (mace), arme inedite. C\u0027est une chasse au tresor repetable, pas juste une ferme passive.",
+        "difficulty":  "Avance",
+        "version":  "1.21 Tricky Trials (Bedrock 1.21.0, juin 2024)",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. En te placant a portee du spawner avec l\u0027effet Mauvais presage (potion ominous / banniere ominous), le spawner devient ominous : mobs plus forts, meilleur butin, et chance de cle ominous pour les coffres ominous. Un coffre (vault) se debloque UNE seule fois par joueur avec sa propre cle — pas de re-ouverture par le meme joueur sur le meme coffre.",
+        "steps":  [
+                      "Repere une chambre d\u0027epreuves et localise ses trial spawners + ses coffres normaux et ominous.",
+                      "Obtiens une bouteille de mauvais presage (depuis un raid / capitaine pillard) ou apporte une banniere ominous, et bois/equipe avant d\u0027activer.",
+                      "Active les spawners en mode ominous en restant a portee, puis bats les vagues renforcees.",
+                      "Recupere les cles (normales et ominous) lachees par les trial spawners apres les vagues.",
+                      "Ouvre les coffres correspondants avec les bonnes cles ; reviens plus tard / change de chambre pour relancer le cycle (un coffre donne ne te re-donne pas de loot)."
+                  ],
+        "tip":  "Vise le coeur lourd (heavy core) dans les coffres ominous (~7,5 % de chance) : combine a une tige de breeze, il fabrique la masse, qui inflige des degats proportionnels a ta hauteur de chute — surtout couplee aux wind charges du Breeze. Garde quelques bouteilles de mauvais presage en reserve.",
+        "reward":  "Butin haut de gamme, enchantements rares, trims d\u0027armure, et le coeur lourd pour fabriquer la masse — une arme totalement nouvelle a maitriser."
+    },
+    {
+        "title":  "Four automatique (super smelter)",
+        "category":  "Automatisation / Four automatique",
+        "novelty":  "Tant que tu cuis tes minerais four par four, tu perds un temps fou. Un super smelter qui fond une double-caisse de minerais pendant que tu fais autre chose, c\u0027est le genre de confort qui donne envie de relancer de gros projets de construction. Beaucoup ne l\u0027ont jamais construit.",
+        "difficulty":  "Moyen",
+        "version":  "Classique",
+        "bedrockNote":  "Fonctionne sur Bedrock/PS5, MAIS Bedrock n\u0027a pas la quasi-connectivite et utilise un ordre de mise a jour redstone different : il faut souvent AJOUTER des repeteurs en tampon pour fiabiliser le timing des entonnoirs. Suis un tuto Bedrock specifiquement.",
+        "steps":  [
+                      "Pose une rangee de fours (commence par 8 ou 16).",
+                      "Au-dessus de chaque four, un entonnoir d\u0027alimentation en objets ; sur le cote, un entonnoir pour le combustible ; en dessous, un entonnoir de chaine qui collecte vers un coffre.",
+                      "Relie un coffre d\u0027entree objets et un coffre d\u0027entree combustible qui repartissent sur toute la rangee.",
+                      "Ajoute les repeteurs-tampon recommandes pour le timing Bedrock.",
+                      "Pour les tres gros volumes, utilise un wagonnet a entonnoir sur rails au-dessus des fours pour distribuer equitablement."
+                  ],
+        "tip":  "Alimente le four en combustible avec du charbon de bois produit par une ferme a arbres, ou recupere le bambou (un bloc de bambou = excellent combustible renouvelable et bon marche). Un coffre de bambou pousse ton smelter a fond sans miner de charbon.",
+        "reward":  "Cuisson en masse autonome : lingots, verre, nourriture cuite — tu deposes et tu reviens, c\u0027est fini."
+    },
+    {
+        "title":  "Ferme a cultures automatique avec villageois fermier",
+        "category":  "Ferme de cultures / Nourriture",
+        "novelty":  "Passer d\u0027une parcelle qu\u0027on recolte a la main a une ferme qui se replante et se recolte seule, c\u0027est un vrai declic \u0027ma base devient vivante\u0027. Beaucoup ont une ferme manuelle mais jamais tente la version 100 % auto avec un fermier — nourriture infinie et matiere a composter/echanger.",
+        "difficulty":  "Avance",
+        "version":  "Classique",
+        "bedrockNote":  "Fonctionne sur Bedrock/PS5 pour carottes, pommes de terre, ble et betteraves. Sur Bedrock il faut un niveau de lumiere d\u0027au moins 9 pour faire pousser. La ferme doit etre ENTIEREMENT dans un village OU a plus de 32 blocs de tout village, sinon le fermier part rejoindre le village au lieu de cultiver. Le fermier tend les terres labourees jusqu\u0027a 9 blocs en X/Z et 1 bloc en Y autour de lui.",
+        "steps":  [
+                      "Construis une plateforme de terre labouree avec une source d\u0027eau centrale et un eclairage suffisant (lumiere 9+).",
+                      "Place des entonnoirs (ou wagonnets a entonnoir) sous les terres labourees pour recuperer les recoltes au sol.",
+                      "Enferme un villageois fermier sur la plateforme avec un stock de graines/legumes dans son inventaire de depart pour qu\u0027il commence a planter.",
+                      "Le fermier recolte et replante en boucle ; il jette le surplus de nourriture, que les entonnoirs captent.",
+                      "Renvoie la recolte vers un composteur (pour de la poudre d\u0027os) ou un coffre de stockage."
+                  ],
+        "tip":  "Donne au fermier un peu de chaque culture pour qu\u0027il diversifie, et oriente le surplus vers un composteur automatique : ca te fait de la poudre d\u0027os gratuite pour booster d\u0027autres cultures (cactus, bambou, melon).",
+        "reward":  "Nourriture et matiere premiere illimitees, base pour le commerce avec les villageois et la poudre d\u0027os."
+    },
+    {
+        "title":  "Ferme a raids (emeraudes et materiel)",
+        "category":  "Ferme a raids",
+        "novelty":  "Declencher des raids a la chaine pour recolter emeraudes, livres enchantes, outils et armures de fer : c\u0027est intense, spectaculaire et tres rentable. Si tu n\u0027as jamais transforme un avant-poste de pillards en machine a butin, ca donne un objectif de combat clair et gratifiant.",
+        "difficulty":  "Avance",
+        "version":  "Classique (mecaniques ajustees en 1.21)",
+        "bedrockNote":  "Fonctionne sur Bedrock/PS5. ATTENTION : depuis la 1.21, tuer un capitaine donne le Mauvais presage, qui se transforme en Raid Omen quand tu entres dans un village, avec un delai de ~30 s avant le declenchement du raid. Les fermes ne sont donc plus instantanement \u0027AFK\u0027 comme avant — les debits sont plus bas mais restent eleves. Prevois ce delai dans ton cycle.",
+        "steps":  [
+                      "Trouve un avant-poste de pillards et installe une plateforme proche pour farmer les capitaines (drapeau sur la tete).",
+                      "Tue un capitaine pour obtenir le Mauvais presage, puis entre dans un village (ou ta zone de village dediee) pour declencher le Raid Omen (~30 s avant le raid).",
+                      "Construis une arene fermee ou les vagues de raid spawnent et tombent dans une zone de mise a mort.",
+                      "Place des entonnoirs vers des coffres / ton trieur pour collecter emeraudes et drops.",
+                      "Enchaine : apres chaque raid reussi, relance avec un nouveau Mauvais presage en respectant le delai."
+                  ],
+        "tip":  "Garde un villageois \u0027cloche\u0027 protege pour relancer facilement, et stocke les bouteilles de mauvais presage obtenues : elles servent AUSSI a passer les trial spawners en mode ominous (objectif vaults). Tes deux fermes se nourrissent l\u0027une l\u0027autre.",
+        "reward":  "Emeraudes en quantite (commerce illimite), livres enchantes, totems d\u0027immortalite via les Evokers, et un defi de combat repetable."
+    },
+    {
+        "title":  "Ferme a poudre a canon avec chats (creepers)",
+        "category":  "Ferme a mobs / Ressources",
+        "novelty":  "La poudre a canon debloque TNT, fusees d\u0027elytres et potions de souffle : si tu veux relancer l\u0027exploration aerienne et le minage a la TNT, c\u0027est le declic. La version \u0027avec chats\u0027 qui pousse les creepers vers le vide est un petit projet malin que beaucoup ignorent.",
+        "difficulty":  "Moyen",
+        "version":  "Classique",
+        "bedrockNote":  "Fonctionne sur Bedrock/PS5. ATTENTION : l\u0027astuce des trappes sur un plafond de 2 blocs (pour ne laisser spawner QUE les creepers) NE marche PAS sur Bedrock — les trappes n\u0027offrent pas une surface de spawn valide et ne bloquent pas fiablement les grands mobs. On compte donc sur les chats : les creepers les fuient (rayon ~6 blocs) et se jettent dans la zone de chute.",
+        "steps":  [
+                      "Construis une plateforme de spawn sombre et plate (sans dependre du truc des trappes 2 blocs, qui ne marche pas sur Bedrock).",
+                      "Place 1 ou 2 chats en securite au bord de la zone de chute : les creepers fuient les chats et sont pousses vers le vide.",
+                      "Cree une chute qui amene les creepers a tres bas PV, puis finis-les a l\u0027epee Butin III (multiplie la poudre).",
+                      "Entonnoirs sous la zone de mise a mort vers un coffre.",
+                      "Reste AFK a la bonne distance de simulation pour maintenir le spawn (eclaire/mure les grottes autour pour concentrer le spawn sur ta plateforme)."
+                  ],
+        "tip":  "Tue les creepers avec une epee Butin III pour maximiser la poudre. Bonus : si un squelette tue un creeper, celui-ci lache un disque de musique — une mecanique a provoquer manuellement pour le fun.",
+        "reward":  "Poudre a canon en masse : TNT pour le minage, fusees pour voler a l\u0027elytre, et potions de souffle."
+    },
+    {
+        "title":  "Auto-crafteur (Crafter) : objets fabriques en serie",
+        "category":  "Automatisation / Auto-craft",
+        "novelty":  "Le bloc Crafter (2024) est la plus grosse revolution d\u0027automatisation depuis des annees et plein de joueurs ne l\u0027ont jamais branche. Fabriquer automatiquement des blocs de fer, du papier, des fusees, du beton, du charbon de bois en blocs... ca ouvre des chaines de production completes — un terrain de jeu redstone tout neuf.",
+        "difficulty":  "Avance",
+        "version":  "1.21 Tricky Trials (Bedrock 1.21.0, juin 2024)",
+        "bedrockNote":  "Le Crafter est entierement implemente sur Bedrock/PS5. Recette : 5 lingots de fer + 2 redstone + 1 table de craft + 1 distributeur (dropper) dans la grille 3x3 (fer en haut, fer-table-fer au milieu, redstone-dropper-redstone en bas). Il fabrique quand il recoit une impulsion de redstone ; tu peux verrouiller des slots de la grille pour figer la recette.",
+        "steps":  [
+                      "Fabrique un Crafter et configure sa grille avec la recette voulue (ex. 9 lingots -\u003e bloc de fer), en verrouillant les slots vides pour eviter les mauvais placements.",
+                      "Alimente le Crafter en ingredients via des entonnoirs depuis tes fermes (fer, canne a sucre/papier, etc.).",
+                      "Branche une horloge redstone simple (ou un comparateur qui detecte quand la grille est pleine) pour envoyer l\u0027impulsion.",
+                      "Recupere le produit fini par un entonnoir en dessous vers un coffre.",
+                      "Combine plusieurs Crafters en chaine pour des recettes a plusieurs etapes."
+                  ],
+        "tip":  "Utilise un comparateur lisant le Crafter pour ne declencher l\u0027impulsion QUE quand tous les slots requis sont remplis : ca evite les crafts rates et le gaspillage. Branche sur ta ferme a canne a sucre, il te sort fusees et livres en continu.",
+        "reward":  "Chaines de fabrication autonomes : blocs de stockage, papier, fusees, beton, charbon de bois — la redstone moderne dans toute sa puissance."
+    },
+    {
+        "title":  "Ferme a bambou + charbon de bois (combustible auto)",
+        "category":  "Ferme de cultures / Automatisation",
+        "novelty":  "Le bambou pousse vite, se recolte tout seul avec un piston, et fait un excellent combustible : c\u0027est la source d\u0027energie renouvelable qui alimente ton super smelter SANS jamais miner de charbon. Projet simple et hyper satisfaisant a boucler avec le four auto et le Crafter.",
+        "difficulty":  "Facile",
+        "version":  "Classique",
+        "bedrockNote":  "Fonctionne sur Bedrock/PS5. Le bambou se casse net avec un piston quand il atteint la hauteur du capteur ; un observateur (observer) detecte la croissance et declenche le piston. Tout est en blocs vanilla disponibles sur console.",
+        "steps":  [
+                      "Plante une rangee de bambou sur du sable/terre avec de l\u0027eau pour collecter au sol.",
+                      "Face a chaque tige, a la bonne hauteur, place un observateur qui regarde la pousse, relie a un piston qui casse le bambou.",
+                      "Mets des entonnoirs (ou de l\u0027eau qui pousse vers un entonnoir) pour collecter le bambou recolte.",
+                      "Envoie une partie du bambou direct au super smelter comme combustible, et une autre partie vers un Crafter pour faire des blocs de bambou (encore meilleur combustible).",
+                      "Le tout tourne en boucle des que tu es a portee."
+                  ],
+        "tip":  "9 bambous -\u003e 1 bloc de bambou via le Crafter : le bloc brule bien plus longtemps que la tige, c\u0027est le combustible renouvelable le plus rentable a fabriquer en masse pour tes fours.",
+        "reward":  "Combustible illimite et renouvelable pour tout ton reseau de fours, sans jamais miner de charbon."
+    },
+    {
+        "title":  "Ferme a or au Nether (piglins zombifies)",
+        "category":  "Ferme a mobs / Ressources",
+        "novelty":  "Une ferme a or au Nether, c\u0027est de l\u0027or ET de l\u0027XP a tres haut debit. Peu de joueurs Bedrock s\u0027y attaquent alors que c\u0027est l\u0027une des fermes les plus rentables du jeu, et ca te redonne une raison de construire un gros projet dans le Nether.",
+        "difficulty":  "Expert",
+        "version":  "Classique",
+        "bedrockNote":  "Fonctionne sur Bedrock/PS5, MAIS le toit du Nether n\u0027est PAS accessible sur Bedrock (le bedrock du plafond est incassable, contrairement a Java). Les fermes Bedrock se construisent donc dans un grand vide eclaire d\u0027un biome Nether (Nether Wastes), souvent en attirant les piglins zombifies vers une zone de chute, parfois via des portails + oeufs de tortue. Les mecaniques de spawn diffment de Java, suis un tuto Bedrock recent pour les hauteurs/espacements exacts.",
+        "steps":  [
+                      "Choisis un biome Nether Wastes et cree une grande plateforme de spawn dans un vide eclaire, loin de toute autre zone de spawn (mure/eclaire les alentours).",
+                      "Construis des plateformes de spawn de piglins zombifies avec un systeme d\u0027eau/poussee qui les amene vers une chute (ou utilise des oeufs de tortue / portails pour les attirer, selon le design Bedrock).",
+                      "Amene-les a 1 PV via la chute, puis finis-les avec une epee Butin III (or et pepites grimpent en fleche).",
+                      "Place des entonnoirs vers un coffre pour or, pepites, et parfois equipement.",
+                      "Reste AFK a la bonne hauteur ; isole bien la zone de kill (un piglin en colere peut alerter le groupe)."
+                  ],
+        "tip":  "Comme le toit du Nether est inaccessible sur Bedrock, soigne l\u0027eclairage et le mur-age de TOUTE la zone autour de ta plateforme : c\u0027est le seul moyen de concentrer le spawn sur tes plateformes et d\u0027eviter les piglins parasites ailleurs.",
+        "reward":  "Or et XP a tres haut debit, equipement en or, et une raison de reinvestir le Nether avec un gros projet."
+    },
+    {
+        "title":  "Conquérir une Chambre des Épreuves",
+        "category":  "Structure récente",
+        "novelty":  "C\u0027est LA grosse nouveauté de jeu post-2024 : un donjon de combat souterrain entièrement neuf, avec un loot qu\u0027on ne trouve nulle part ailleurs. Si ton monde date d\u0027avant juin 2024, ces structures se génèrent dans les chunks non encore explorés — donc il y en a forcément à découvrir autour de chez toi. Parfait pour relancer une aventure.",
+        "difficulty":  "Moyen",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "Disponible sur Bedrock/PS5 depuis la 1.21.0 (juin 2024), mécaniques identiques à Java (générateurs d\u0027épreuve, coffres-forts, clés). Rien d\u0027exclusif Java ici.",
+        "steps":  [
+                      "Descends entre Y=-40 et Y=-20 environ (niveau deepslate) et explore horizontalement : la chambre est faite de cuivre et de briques de tuf, très reconnaissable.",
+                      "Repère les générateurs d\u0027épreuve (trial spawners) : ils font apparaître les mobs par vagues et s\u0027adaptent au nombre de joueurs.",
+                      "Ramasse les clés d\u0027épreuve (trial keys) que le générateur éjecte une fois la vague terminée.",
+                      "Utilise les clés sur les coffres-forts (vaults) pour récupérer le loot — chaque coffre-fort n\u0027est ouvrable qu\u0027une fois par joueur.",
+                      "Prends ton temps : pose des torches et bloque les couloirs pour ne pas te faire submerger."
+                  ],
+        "tip":  "Apporte une boussole et note les coordonnées de l\u0027entrée : les chambres sont labyrinthiques et on se perd vite. Garde aussi du lait ou des seaux d\u0027eau pour les flèches empoisonnées des Bogged.",
+        "reward":  "Loot unique (composants de la Masse, enchantements, émeraudes, cuivre) et accès aux deux mécaniques suivantes (Masse + épreuves néfastes)."
+    },
+    {
+        "title":  "Forger la Masse (Mace)",
+        "category":  "Arme rare",
+        "novelty":  "Première nouvelle arme de mêlée depuis des années, avec une mécanique inédite : l\u0027attaque smash qui convertit tes dégâts de chute en dégâts d\u0027arme. C\u0027est une raison à elle seule de retourner explorer, et ça change complètement la façon de combattre.",
+        "difficulty":  "Avancé",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Le Cœur lourd (Heavy Core) ne se trouve QUE dans les coffres-forts néfastes (ominous vaults) des chambres des épreuves.",
+        "steps":  [
+                      "Récupère d\u0027abord une tige de Breeze (Breeze rod) en tuant des Breezes via les générateurs d\u0027épreuve d\u0027une chambre classique (la tige tombe à 100 %).",
+                      "Active le mode néfaste : bois une fiole néfaste (ominous bottle) dans ou près de la chambre pour avoir l\u0027effet Présage d\u0027épreuve (Trial Omen) — les générateurs deviennent alors néfastes.",
+                      "Vide les générateurs néfastes pour obtenir des clés d\u0027épreuve néfastes, puis ouvre les coffres-forts néfastes : le Cœur lourd a environ 7,5 % de chance par coffre, prévois donc plusieurs coffres.",
+                      "Assemble le Cœur lourd au-dessus de la tige de Breeze (même colonne) dans la grille d\u0027artisanat ou ton inventaire pour créer la Masse.",
+                      "Teste l\u0027attaque smash : saute avant de frapper — plus la chute est haute, plus les dégâts montent."
+                  ],
+        "tip":  "Pour les enchantements : Densité (Density) ET Ténacité (Breach) sont incompatibles entre eux (choisis l\u0027un OU l\u0027autre), mais les deux se combinent avec Vent déferlant (Wind Burst), qui te propulse en l\u0027air après un smash pour enchaîner. Un bon set : Densité V + Vent déferlant III + Solidité + Raccommodage.",
+        "reward":  "L\u0027arme de mêlée la plus puissante du jeu, capable d\u0027infliger des dégâts massifs depuis une chute, et une nouvelle façon de jouer le combat."
+    },
+    {
+        "title":  "Explorer le Jardin Blême et apprivoiser la peur",
+        "category":  "Biome rare récent",
+        "novelty":  "Un biome totalement neuf, gris et angoissant, avec un mob unique qui ne bouge QUE quand tu ne le regardes pas (façon Ange Pleureur de Doctor Who). C\u0027est l\u0027ambiance la plus originale ajoutée récemment — ça réveille la curiosité immédiatement.",
+        "difficulty":  "Facile",
+        "version":  "1.21.50 (décembre 2024)",
+        "bedrockNote":  "Disponible sur Bedrock/PS5 depuis la 1.21.50. Le Jardin Blême est une variante de forêt sombre et se génère dans les zones non explorées de ton monde.",
+        "steps":  [
+                      "Cherche une forêt sombre (Dark Forest) et explore : le Jardin Blême est une variante de ce biome, reconnaissable à ses chênes pâles gris, sa mousse pâle et ses Eyeblossoms.",
+                      "Récolte du bois de chêne pâle et de la mousse pâle, et cueille les Eyeblossoms (fleurs qui s\u0027ouvrent la nuit).",
+                      "Repère un Creaking, qui n\u0027apparaît que la nuit : il est immobile quand tu le regardes, et te poursuit quand tu détournes les yeux.",
+                      "Pour le neutraliser définitivement, trouve et détruis son Cœur du Creaking (Creaking Heart), un bloc caché à l\u0027intérieur d\u0027un tronc de chêne pâle — c\u0027est sa source.",
+                      "Frappe le Creaking (il est invulnérable mais réagit) pour faire apparaître des amas de résine sur les troncs, puis récolte la résine pour les blocs décoratifs."
+                  ],
+        "tip":  "Le Creaking ne peut pas te blesser tant que tu le fixes en continu. Recule en le gardant dans ton champ de vision. De jour il ne se génère pas, c\u0027est le moment idéal pour casser son Cœur tranquillement.",
+        "reward":  "Bois de chêne pâle (palette de construction gris clair unique), blocs de résine, et une expérience d\u0027horreur ambiante inédite."
+    },
+    {
+        "title":  "Apprivoiser un Ghast Heureux et voler en équipe",
+        "category":  "Mob rare récent / Monture",
+        "novelty":  "La toute dernière grosse nouveauté : la première vraie monture volante du jeu en survie, qui transporte jusqu\u0027à 4 joueurs. En solo c\u0027est ta première plateforme aérienne libre ; à plusieurs, une raison d\u0027inviter des amis. Le cycle d\u0027élevage (ghast séché → bébé → adulte) est totalement neuf.",
+        "difficulty":  "Moyen",
+        "version":  "1.21.90 / Chase the Skies (juin 2025)",
+        "bedrockNote":  "Disponible sur Bedrock/PS5 depuis la 1.21.90. Le Ghast séché se trouve près des fossiles du Nether dans les vallées de sable d\u0027âme, ou se fabrique.",
+        "steps":  [
+                      "Va dans le Nether, dans une vallée de sable d\u0027âme (Soul Sand Valley), et cherche un Ghast séché (Dried Ghast) — ou fabrique-en un avec 1 sable d\u0027âme entouré de 8 larmes de ghast (3x3).",
+                      "Ramène le bloc dans l\u0027Overworld et place-le dans l\u0027eau : son apparence change progressivement en s\u0027hydratant.",
+                      "Une fois hydraté, il éclôt en Ghastling (bébé) ; nourris-le de boules de neige pour accélérer sa croissance.",
+                      "Quand il devient un Ghast Heureux adulte, fabrique un harnais (Harness — 3 cuirs, 2 verres, 1 laine) et équipe-le sur le ghast.",
+                      "Monte dessus et décolle : jusqu\u0027à 4 joueurs au total peuvent embarquer (le premier monté pilote)."
+                  ],
+        "tip":  "Le Ghast Heureux ne prend pas feu et ne t\u0027attaque jamais. C\u0027est une plateforme stable idéale pour construire en hauteur, comme un échafaudage volant.",
+        "reward":  "Une monture volante pour 4 joueurs, transport en équipe, et un compagnon adorable — idéal pour repeupler le ciel de ton monde."
+    },
+    {
+        "title":  "Survivre à la Cité Antique sans réveiller le Warden",
+        "category":  "Structure / Défi furtif",
+        "novelty":  "Le défi de tension le plus intense du jeu : un boss quasi imbattable qui te traque au son. Même si la structure existe depuis 1.19, beaucoup de joueurs ne l\u0027ont jamais vraiment pillée par peur. La revisiter avec une vraie stratégie furtive, c\u0027est une montée d\u0027adrénaline garantie.",
+        "difficulty":  "Avancé",
+        "version":  "1.19 The Wild Update",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Le Warden, le Deep Dark et la boussole de récupération fonctionnent à l\u0027identique de Java.",
+        "steps":  [
+                      "Descends vers Y=-51 environ et cherche le biome Deep Dark (sculk) ; la cité antique génère son sol à ce niveau.",
+                      "Avance accroupi en permanence et évite les capteurs sculk et les hurleurs (shriekers) qui font monter l\u0027alerte.",
+                      "Apporte de la laine pour étouffer le son de tes pas, et des projectiles (boules de neige) pour détourner le Warden si besoin.",
+                      "Vise les coffres : cherche le livre d\u0027Enchantement Foulée Rapide (Swift Sneak), introuvable ailleurs.",
+                      "Récupère des Échardes d\u0027écho (Echo Shards) pour fabriquer une boussole de récupération (Recovery Compass)."
+                  ],
+        "tip":  "Quand un hurleur s\u0027active assez de fois, le Warden émerge : lance une boule de neige ou une flèche au loin pour détourner son attention (il va vers le dernier bruit), puis fuis dans la direction opposée. Bloque les hurleurs avec des blocs avant de fouiller.",
+        "reward":  "Foulée Rapide III (déplacement quasi-normal en accroupi), boussole de récupération (pointe vers ta dernière mort), et un disque de musique rare (Otherside)."
+    },
+    {
+        "title":  "Piller un Manoir et décrocher le Totem de l\u0027immortalité",
+        "category":  "Structure / Loot vital",
+        "novelty":  "Le manoir est si rare et si loin du spawn que beaucoup ne l\u0027ont jamais visité. C\u0027est la SEULE source du Totem de l\u0027immortalité (qui te ressuscite sur place) et on peut aussi y libérer des Allays. Une vraie expédition lointaine qui justifie un grand voyage.",
+        "difficulty":  "Avancé",
+        "version":  "Classique (Allay ajouté en 1.19)",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Depuis la 1.21.50, les manoirs peuvent aussi se générer dans les Jardins Blêmes, pas seulement dans les forêts sombres classiques.",
+        "steps":  [
+                      "Localise un manoir : achète une carte d\u0027explorateur des bois auprès d\u0027un villageois cartographe, ou voyage très loin pour trouver une forêt sombre / un Jardin Blême.",
+                      "Arrive de jour et sécurise l\u0027extérieur (le toit est un bon point d\u0027entrée sûr).",
+                      "Affronte les Evokers (lanceurs de sorts) : ils invoquent des Vexes et peuvent te transpercer — c\u0027est eux qui lâchent le Totem de l\u0027immortalité.",
+                      "Fouille pièce par pièce : certaines salles cachées renferment les meilleurs coffres (cherche les murs ou planchers anormaux).",
+                      "Libère les Allays emprisonnés dans les cellules pour t\u0027aider à collecter et trier des objets ensuite."
+                  ],
+        "tip":  "Bloque les couloirs derrière toi avec des blocs pour combattre les Evokers un par un. Les Vexes traversent les murs : reste dans un espace ouvert pour les voir arriver, et garde un bouclier contre les Vindicators.",
+        "reward":  "Totem(s) de l\u0027immortalité (anti-mort), Allays (compagnons collecteurs/trieurs très utiles), et loot rare."
+    },
+    {
+        "title":  "Vaincre les Gardiens Anciens et assécher un Monument",
+        "category":  "Structure océanique",
+        "novelty":  "Un méga-projet d\u0027exploration aquatique qu\u0027on repousse souvent. C\u0027est le seul endroit pour les éponges et la principale source de prismarine et de lanternes de mer en quantité. Transformer un monument en base sous-marine, c\u0027est un chantier épique qui redonne un cap au jeu.",
+        "difficulty":  "Avancé",
+        "version":  "Classique",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. La silhouette du monument se repère depuis la surface dans les océans profonds.",
+        "steps":  [
+                      "Cherche un océan profond et repère la silhouette en prismarine ; prépare des potions de respiration aquatique et de vision nocturne.",
+                      "Équipe un casque avec Affinité aquatique (Aqua Affinity) + Respiration, et utilise des conduits ou de la pierre lumineuse pour y voir.",
+                      "Chasse les 3 Gardiens Anciens (Elder Guardians) : ils infligent Fatigue de minage (Mining Fatigue) qui ralentit fortement le minage — élimine-les en premier.",
+                      "Une fois les Gardiens morts, vide l\u0027eau (éponges + seaux) ou installe-toi par poches d\u0027air.",
+                      "Récupère les éponges humides dans certaines salles, sèche-les dans un four, et mine les 8 blocs d\u0027or cachés dans la salle au trésor."
+                  ],
+        "tip":  "Bois du lait pour retirer la Fatigue de minage juste avant de creuser. Une éponge sèche absorbe un grand volume d\u0027eau d\u0027un coup : c\u0027est l\u0027outil n°1 pour assécher le monument et en faire une base.",
+        "reward":  "Éponges (gestion de l\u0027eau), prismarine et lanternes de mer (construction), blocs d\u0027or, et une future base sous-marine spectaculaire."
+    },
+    {
+        "title":  "Faire de l\u0027archéologie dans des Ruines des Sentiers",
+        "category":  "Structure / Mécanique sous-exploitée",
+        "novelty":  "L\u0027archéologie est une mécanique entière (le pinceau, les blocs suspects) que beaucoup de joueurs n\u0027ont jamais touchée. Les Ruines des Sentiers sont enfouies et discrètes, donc faciles à manquer — et c\u0027est la seule source de plusieurs modèles d\u0027ornement d\u0027armure et d\u0027un disque rare.",
+        "difficulty":  "Moyen",
+        "version":  "1.20 Trails \u0026 Tales",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Fabrique un pinceau (Brush) avec 1 plume + 1 lingot de cuivre + 1 bâton, alignés en colonne.",
+        "steps":  [
+                      "Cherche dans les taïgas, vieilles forêts ou jungles : repère des routes en pierre/briques à demi enterrées (souvent partiellement sous terre).",
+                      "Creuse délicatement autour : la structure est enfouie dans la terre, le gravier et le gravier suspect (suspicious gravel).",
+                      "Utilise le pinceau LENTEMENT sur chaque bloc de gravier suspect pour extraire l\u0027objet sans le détruire.",
+                      "Collecte les tessons de poterie (pottery sherds) et les 4 modèles d\u0027ornement exclusifs (Host, Raiser, Shaper, Wayfinder).",
+                      "Assemble 4 tessons (ou 1 tesson + 3 briques) dans la grille d\u0027artisanat pour fabriquer une poterie décorée."
+                  ],
+        "tip":  "Casser un bloc suspect d\u0027un coup de pioche détruit son contenu : utilise UNIQUEMENT le pinceau, et reste immobile pendant le brossage (bouger annule la progression). Les drops étant rares (~1,8 % par bloc sur Bedrock), arme-toi de patience et de plusieurs pinceaux.",
+        "reward":  "Le disque de musique « Relic » (exclusif aux Ruines des Sentiers), 4 ornements d\u0027armure introuvables ailleurs, des tessons pour des poteries décorées, et la satisfaction de fouiller un site perdu."
+    },
+    {
+        "title":  "Ressusciter un Sniffer, le mob disparu",
+        "category":  "Mob rare / Mécanique sous-exploitée",
+        "novelty":  "Faire renaître une espèce éteinte est un concept unique au jeu. Le Sniffer ne spawn jamais naturellement : il faut le déterrer, le faire éclore, puis l\u0027utiliser pour trouver des plantes décoratives qu\u0027on n\u0027a aucune autre façon d\u0027obtenir. Une quête de collectionneur très gratifiante.",
+        "difficulty":  "Moyen",
+        "version":  "1.20 Trails \u0026 Tales",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Particularité Bedrock : seuls les Sniffers en pleine santé peuvent se reproduire ; une graine de torchflower les soigne aussi.",
+        "steps":  [
+                      "Va dans un océan chaud et cherche des ruines marines (warm ocean ruins) contenant du sable suspect (suspicious sand).",
+                      "Brosse le sable suspect au pinceau pour extraire un œuf de Sniffer (Sniffer egg) — il est rare (~6,7 % par bloc), prévois plusieurs blocs.",
+                      "Pose l\u0027œuf sur un bloc de mousse pour qu\u0027il éclose plus vite (10 min au lieu de 20 sur un autre bloc).",
+                      "Laisse le Sniffer adulte renifler le sol naturel : il creuse et déterre des graines anciennes (torchflower et pitcher pod).",
+                      "Plante ces graines pour faire pousser la Torchflower et la Plante-pichet, puis nourris deux Sniffers en bonne santé de graines de torchflower pour les reproduire."
+                  ],
+        "tip":  "Garde tes Sniffers dans un enclos avec beaucoup de blocs d\u0027herbe/terre : ils ne reniflent que sur des surfaces naturelles, et un grand espace augmente le nombre de graines déterrées.",
+        "reward":  "Le Sniffer (mob de compagnie unique), des fleurs exclusives (Torchflower, Pitcher Plant) pour la déco, et le succès de réintroduire une espèce."
+    },
+    {
+        "title":  "Équiper ton loup d\u0027une armure d\u0027Armadillo",
+        "category":  "Mob / Équipement récent",
+        "novelty":  "Pouvoir blinder son chien est une nouveauté que beaucoup ignorent. L\u0027Armadillo lui-même est un mob récent au comportement original (il se roule en boule face au danger). Ça donne une vraie raison d\u0027aller dans les savanes/badlands et de redonner de l\u0027importance à tes loups.",
+        "difficulty":  "Facile",
+        "version":  "1.20.5 / Armored Paws",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. L\u0027Armadillo se trouve dans les savanes et les plateaux de badlands.",
+        "steps":  [
+                      "Pars dans une savane ou un plateau de badlands et repère un Armadillo (il se roule en boule quand tu approches ou en présence d\u0027un mob hostile).",
+                      "Récupère des écailles d\u0027Armadillo (Armadillo scutes) : il en lâche une toutes les quelques minutes naturellement, ou tu peux le brosser au pinceau pour en obtenir directement.",
+                      "Reproduis-en plusieurs en les nourrissant d\u0027yeux d\u0027araignée (Spider Eye) pour une production régulière d\u0027écailles.",
+                      "Fabrique une armure de loup (Wolf Armor) avec 6 écailles d\u0027Armadillo dans la grille d\u0027artisanat.",
+                      "Équipe l\u0027armure sur un loup apprivoisé et répare-la avec d\u0027autres écailles quand elle s\u0027use."
+                  ],
+        "tip":  "L\u0027armure de loup peut être teinte avec des colorants et retirée avec des cisailles sans la casser. Avant un gros combat ou une chambre des épreuves, blinde ton loup : il devient un allié bien plus durable.",
+        "reward":  "Une armure colorable et réparable pour tes loups (ils survivent enfin aux combats), des Armadillos comme nouveaux animaux d\u0027élevage, et un compagnonnage renforcé."
+    },
+    {
+        "title":  "Bâtir une base dans des Grottes Luxuriantes",
+        "category":  "Biome souterrain",
+        "novelty":  "Beaucoup de joueurs ont aperçu des Grottes Luxuriantes sans jamais s\u0027y installer. C\u0027est le seul endroit pour l\u0027Axolotl et le Calmar lumineux, et l\u0027ambiance verdoyante souterraine tranche radicalement avec le reste. Y construire une base secrète relance l\u0027envie de creuser.",
+        "difficulty":  "Facile",
+        "version":  "1.18 Caves \u0026 Cliffs Part II",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Indice de surface : un arbre d\u0027azalée, ou des racines suspendues et un Spore Blossom au plafond, signalent une grotte luxuriante en dessous.",
+        "steps":  [
+                      "Cherche en surface des arbres d\u0027azalée (azalea trees) : un azalée pousse souvent juste au-dessus d\u0027une grotte luxuriante — creuse en dessous.",
+                      "Une fois dans la grotte, capture des Axolotls au seau (ils n\u0027existent que là) pour t\u0027aider à combattre sous l\u0027eau.",
+                      "Récolte des baies brillantes (glow berries) et de la mousse pour décorer et t\u0027éclairer naturellement.",
+                      "Repère les Spore Blossoms au plafond et les bassins d\u0027eau : c\u0027est le cadre parfait pour une base.",
+                      "Installe ta base : la végétation et les plans d\u0027eau en font un lieu magnifique et défendable."
+                  ],
+        "tip":  "Un Axolotl en seau peut être relâché près de tes combats sous-marins : ils attaquent les Drowned et les Gardiens, et te donnent l\u0027effet Régénération s\u0027ils tuent un ennemi pendant que tu es à proximité.",
+        "reward":  "Axolotls (alliés de combat aquatique et animaux de compagnie), baies brillantes (éclairage/nourriture), et un nouveau type de base souterraine verdoyante."
+    },
+    {
+        "title":  "Débloquer le trophée « Adventuring Time » (les biomes)",
+        "category":  "Succès / Trophée Bedrock",
+        "novelty":  "Un trophée qui donne un OBJECTIF clair à l\u0027exploration : visiter une liste de biomes variés. Au lieu d\u0027errer sans but, tu coches une liste — chaque expédition a un sens et t\u0027emmène voir des biomes que tu n\u0027aurais jamais cherchés.",
+        "difficulty":  "Moyen",
+        "version":  "Classique (mis à jour avec les nouveaux biomes)",
+        "bedrockNote":  "Sur Bedrock/PS5 c\u0027est un trophée. Le seuil est bien plus bas que sur Java : il faut visiter 17 biomes différents (et non une cinquantaine comme sur Java). Vérifie ta progression dans le menu Succès en jeu.",
+        "steps":  [
+                      "Ouvre le menu Succès/Trophées et repère « Adventuring Time » pour voir ta progression actuelle (X / 17).",
+                      "Note les biomes qui te manquent et privilégie les rares (Bosquet de cerisiers, Jardin Blême, badlands, océans glacés profonds, jungle de bambous).",
+                      "Planifie quelques expéditions thématiques : un voyage « océans » en bateau, un voyage « grottes » (luxuriantes, dripstone, deep dark).",
+                      "Utilise un cheval ou des élytres pour couvrir de grandes distances et longe les frontières de biomes pour en attraper plusieurs au passage.",
+                      "Reviens vérifier le compteur pour cibler précisément les derniers biomes manquants."
+                  ],
+        "tip":  "Les biomes souterrains (Lush Caves, Dripstone, Deep Dark) comptent : ne les oublie pas. Certains micro-biomes (rivière gelée, plage de pierre) se ratent facilement — longe les côtes et les limites de biomes.",
+        "reward":  "Un trophée satisfaisant, une carte de ton monde bien plus complète, et la découverte de biomes magnifiques que tu aurais ignorés."
+    },
+    {
+        "title":  "Habiller ton armure avec les Ornements (Armor Trims)",
+        "category":  "Cosmétique / Mécanique sous-exploitée",
+        "novelty":  "Les ornements d\u0027armure transforment ton apparence en mélangeant de nombreux motifs et matériaux — des milliers de combinaisons. C\u0027est une chasse au trésor cosmétique qui te pousse à visiter une grande variété de structures, et le résultat te donne une armure vraiment personnelle au lieu du diamant générique.",
+        "difficulty":  "Moyen",
+        "version":  "1.20 Trails \u0026 Tales",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Chaque modèle d\u0027ornement (smithing template) se trouve dans une structure précise ; il faut une table de forgeron (smithing table).",
+        "steps":  [
+                      "Liste les modèles que tu veux : Sentinel (ruines marines), Vex (manoir), Ward \u0026 Silence (cité antique), Wild/Coast/Dune/Tide/Snout (ruines et structures diverses), Wayfinder/Raiser/Host/Shaper (ruines des sentiers).",
+                      "Pars chercher chaque modèle dans sa structure d\u0027origine en piochant dans tes autres objectifs d\u0027exploration.",
+                      "Sur une table de forgeron, combine : modèle d\u0027ornement + matériau (or, cuivre, lapis, améthyste, redstone, émeraude, quartz, fer, diamant, netherite) + ta pièce d\u0027armure.",
+                      "Duplique les modèles rares (modèle + 7 du bon matériau de base) pour ne jamais en manquer.",
+                      "Crée un set assorti ou un thème par pièce pour un look unique."
+                  ],
+        "tip":  "Garde une copie de chaque modèle avant de l\u0027appliquer : appliquer un ornement consomme le modèle, mais on peut le dupliquer. Les ornements en cuivre s\u0027oxydent et changent de teinte avec le temps — un effet d\u0027usure naturel sympa.",
+        "reward":  "Une armure entièrement personnalisée et reconnaissable, une raison de visiter presque toutes les structures du jeu, et un projet cosmétique sans fin."
+    },
+    {
+        "title":  "Allume ton premier Beacon (et sa pyramide)",
+        "category":  "Mécanique de progression",
+        "novelty":  "Beaucoup de joueurs minent du fer/diamant pendant des centaines d\u0027heures sans jamais poser de beacon. C\u0027est l\u0027objet qui transforme ta base : effets permanents (vitesse, haste, force) sur toute la zone. C\u0027est le \u0027cap\u0027 de fin de jeu qui redonne un but clair à ton minage et un point central spectaculaire à ta base.",
+        "difficulty":  "Avancé",
+        "version":  "Classique (bloc ancien ; le faisceau a reçu des effets visuels améliorés au fil des MAJ)",
+        "bedrockNote":  "Totalement disponible sur Bedrock/PS5. Différence connue (sans impact pratique) : sur Bedrock, la portée vers le nord et l\u0027ouest est 1 bloc plus longue (21/31/41/51) que vers le sud/est (20/30/40/50). Attention : sur Bedrock, la lave AU-DESSUS du beacon bloque le faisceau (alors qu\u0027elle le laisse passer sur Java). Le Wither (pour la Nether Star) fonctionne identiquement.",
+        "steps":  [
+                      "Tue le Wither pour récupérer une Nether Star : invoque-le avec 4 blocs de Soul Sand/Soul Soil en T + 3 têtes de Wither Skeleton (farme les têtes dans une Nether Fortress). Fais-le dans un espace clos et solide, idéalement sous terre.",
+                      "Craft le beacon : 3 verres en haut, la Nether Star au centre, 5 blocs d\u0027obsidienne en bas (recette dans la table de craft).",
+                      "Construis la pyramide sous le beacon : Tier 1 = 3x3 (9 blocs), puis ajoute 5x5, 7x7 et 9x9 en dessous pour le Tier 4 (164 blocs au total). Fer, or, émeraude, diamant ou netherite : c\u0027est purement cosmétique, le métal ne change rien à la puissance.",
+                      "Pose le beacon AU CENTRE du sommet de la pyramide, avec une vue dégagée vers le ciel (aucun bloc opaque au-dessus).",
+                      "Ouvre l\u0027interface du beacon, choisis l\u0027effet primaire (Haste pour miner, Speed pour te déplacer) et nourris-le avec 1 lingot (fer/or/émeraude/diamant/netherite) pour valider. En Tier 4, tu débloques l\u0027effet secondaire (Regeneration) ou le niveau II de l\u0027effet primaire."
+                  ],
+        "tip":  "Tu peux teindre le faisceau ! Place un verre teinté coloré (stained glass) directement au-dessus du beacon dans la colonne du faisceau : il colore le rayon. Empile plusieurs couleurs pour des dégradés — un repère visible de très loin et un superbe élément de déco nocturne.",
+        "reward":  "Effets de statut permanents dans toute ta base (vitesse, haste, force, saut, résistance, régénération), un repère lumineux visible à des centaines de blocs, et un vrai trophée de fin de jeu."
+    },
+    {
+        "title":  "Le Nether Hub : ta gare centrale de téléportation",
+        "category":  "Infrastructure / Construction utilitaire",
+        "novelty":  "Si tu te déplaces encore à pied ou en bateau entre tes bases, tu perds un temps fou. Le Nether Hub exploite le ratio 8:1 pour transformer 1 bloc parcouru dans le Nether en 8 dans l\u0027Overworld. C\u0027est LE projet qui relie tout ton monde d\u0027un coup et qui donne un sentiment d\u0027empire connecté. Sous-exploité parce que les gens ont peur du calcul de coordonnées — alors qu\u0027il y a une méthode simple.",
+        "difficulty":  "Moyen",
+        "version":  "Classique",
+        "bedrockNote":  "Disponible et identique sur Bedrock/PS5. Active l\u0027affichage des coordonnées dans les paramètres du monde (les coords sont dans le menu, pas via F3 comme sur PC). Les calculateurs de portails en ligne fonctionnent pour Bedrock.",
+        "steps":  [
+                      "Active les coordonnées dans les réglages du monde. Note les coords (X, Y, Z) de ton portail principal côté Overworld.",
+                      "Divise X et Z par 8 (le Y ne change PAS). Exemple : Overworld X=800 Z=-400 → Nether X=100 Z=-50. Va à ces coordonnées dans le Nether.",
+                      "Construis là une grande salle centrale en blocs résistants aux ghasts/blazes (blackstone, briques de pierre, deepslate). C\u0027est ton hub. Pour chaque autre base de l\u0027Overworld, refais le calcul /8 et trace un tunnel depuis le hub vers ce point.",
+                      "Au bout de chaque tunnel, allume un portail. Traverse-le : s\u0027il te ramène au bon endroit dans l\u0027Overworld, le lien est bon. Sinon, casse le portail Overworld mal placé et reconstruis-en un manuellement aux coords exactes calculées.",
+                      "Décore et signalise : panneaux de destination, couleurs de couloir différentes, copper bulbs ou lanternes pour éclairer chaque embranchement."
+                  ],
+        "tip":  "Garde tes portails Overworld à PLUS de 128 blocs d\u0027écart les uns des autres (ou \u003e256 pour être tranquille). Sinon deux portails proches risquent de se \u0027lier\u0027 au même portail Nether et tu sortiras au mauvais endroit. C\u0027est l\u0027erreur n°1 des hubs.",
+        "reward":  "Voyage quasi instantané entre toutes tes bases, une carte mentale unifiée de ton monde, et une magnifique infrastructure souterraine façon métro."
+    },
+    {
+        "title":  "Construis et utilise un Copper Golem (tri automatique)",
+        "category":  "Mob utilitaire / Automatisation déco",
+        "novelty":  "C\u0027est LA grande nouveauté récente : le Copper Golem a gagné une seconde vie après avoir perdu le mob vote 2021. Il trie tout seul tes objets depuis les copper chests vers tes coffres en bois normaux. C\u0027est mignon, vivant, et ça résout enfin le bazar de stockage tout en étant 100% nouveau à découvrir.",
+        "difficulty":  "Moyen",
+        "version":  "1.21.111 \u0027The Copper Age\u0027 (sortie 30 sept. 2025 sur Bedrock)",
+        "bedrockNote":  "Disponible sur Bedrock/PS5 depuis la version 1.21.111 (le pop-up en jeu indiquait 1.21.110, corrigé depuis). Assure-toi que ta PS5 est à jour. Le golem s\u0027oxyde comme le cuivre normal et peut être ciré au rayon de miel pour figer son apparence ; une fois totalement oxydé, il se fige en statue (pose aléatoire).",
+        "steps":  [
+                      "Mets à jour ton jeu vers la dernière version (Copper Age) sur PS5.",
+                      "Fabrique des copper chests : place un coffre normal au centre de la table de craft et entoure-le de 8 lingots de cuivre (recette débloquée une fois que tu as créé un Copper Golem). Ce sont les coffres \u0027source\u0027 que le golem viendra vider.",
+                      "Construis le Copper Golem : pose un bloc de cuivre (n\u0027importe quel stade d\u0027oxydation) et coiffe-le d\u0027une citrouille taillée (carved pumpkin) ou d\u0027une jack o\u0027lantern, comme un golem de fer.",
+                      "Place tes coffres en bois (chest / trapped chest) de tri à proximité. Le golem prend les objets des copper chests et les range dans un coffre déjà vide ou contenant déjà ce type d\u0027objet (jusqu\u0027à 16 items portés à la fois).",
+                      "Optionnel déco/redstone : une fois oxydé en statue (4 poses : debout, course, assis, étoile), relie-la à un comparateur — chaque pose émet un signal redstone distinct (serrure à combinaison, sélecteur secret). Tu peux changer la pose en interagissant avec la statue."
+                  ],
+        "tip":  "Cire le golem avec du rayon de miel (honeycomb) si tu veux qu\u0027il garde sa couleur cuivre brillante et qu\u0027il continue de trier — sinon il s\u0027oxydera, virera au vert, puis se figera en statue (et arrêtera de trier). L\u0027oxydation peut aussi être un effet déco voulu pour une base ancienne.",
+        "reward":  "Un assistant de tri automatique adorable, une base rangée sans effort, et un nouveau jouet redstone via les statues à poses."
+    },
+    {
+        "title":  "Élève un Happy Ghast et survole ton monde à plusieurs",
+        "category":  "Monture / Exploration aérienne",
+        "novelty":  "Première vraie monture VOLANTE et stable du jeu, qui porte jusqu\u0027à 4 joueurs — parfait pour redécouvrir ton monde vu du ciel, repérer des sites de construction, et terraformer à vol d\u0027oiseau. C\u0027est récent, surprenant, et ça change complètement la façon d\u0027aborder l\u0027exploration et le repérage de chantiers.",
+        "difficulty":  "Moyen",
+        "version":  "1.21.90 \u0027Chase the Skies\u0027 (sortie juin 2025)",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Avantage Bedrock : nourrir le Ghastling avec 10 boules de neige le fait grandir d\u0027un coup en Happy Ghast (sur Java, chaque boule réduit le temps restant de 10%).",
+        "steps":  [
+                      "Va dans le Nether trouver un Dried Ghast (bloc \u0027ghast séché\u0027), qui génère dans les Soul Sand Valley, près des fossiles (structures d\u0027os).",
+                      "Rapporte-le dans l\u0027Overworld et place-le dans l\u0027eau : il se réhydrate progressivement en Ghastling (bébé), puis grandit en Happy Ghast. (Sur Bedrock, donne 10 boules de neige au Ghastling pour le faire grandir d\u0027un coup.)",
+                      "Craft un Harness (harnais) : 3 cuirs sur la ligne du haut, puis 1 laine au centre avec 1 verre de chaque côté (rangée du milieu) — soit 3 cuirs, 1 laine, 2 verres. La couleur de la laine = couleur du harnais (16 variantes).",
+                      "Équipe le harnais : clique sur le Happy Ghast adulte avec le harnais en main.",
+                      "Monte dessus (clic droit). Il peut transporter jusqu\u0027à 4 joueurs : embarque des amis pour un tour ou pour bâtir en hauteur ensemble. Une boule de neige tenue en main aide à l\u0027attirer/le diriger."
+                  ],
+        "tip":  "Le Happy Ghast est une plateforme de construction idéale : tu peux placer/casser des blocs depuis son dos pour bâtir en hauteur sans échafaudage. Parfait pour terraformer des montagnes ou poser le sommet d\u0027une grande tour.",
+        "reward":  "Une monture volante stable pour 4 joueurs, du repérage aérien, et un échafaudage vivant pour tes gros chantiers en hauteur."
+    },
+    {
+        "title":  "Base thématique \u0027Âge du Cuivre\u0027 tout en cuivre oxydé",
+        "category":  "Construction thématique",
+        "novelty":  "Le cuivre a explosé en variété (chiseled, grate, bars, chain, chest, bulb, torch...) et il s\u0027oxyde en 4 teintes du orange brillant au vert-de-gris. Tu peux jouer sur ces 4 stades pour créer une palette de construction entièrement nouvelle — une base steampunk / Atlantide / temple ancien que tu n\u0027aurais pas pu faire il y a 2 ans.",
+        "difficulty":  "Moyen",
+        "version":  "Blocs de base copper depuis 1.17 ; l\u0027expansion de palette (chiseled, grate, bulb, chest, torch...) est arrivée avec 1.21 puis 1.21.111 \u0027The Copper Age\u0027 (2025)",
+        "bedrockNote":  "Tous les blocs de cuivre (chiseled copper, copper grate, copper bars, copper chain, copper bulb, copper chest, copper torch) sont sur Bedrock/PS5. La cire au rayon de miel pour figer l\u0027oxydation fonctionne identiquement.",
+        "steps":  [
+                      "Récolte beaucoup de cuivre (mine + raffine, ou farme des drowned/orages). Vise plusieurs piles de lingots.",
+                      "Laisse oxyder différents lots à différents stades (Normal → Exposed → Weathered → Oxidized). Contrôle : un coup de hache recule l\u0027oxydation d\u0027un stade ; la foudre la réinitialise.",
+                      "Fige chaque teinte voulue avec du rayon de miel (wax) pour qu\u0027elle ne change plus, puis trie tes blocs par couleur.",
+                      "Construis en mélangeant les 4 teintes : structure en cuivre oxydé vert, accents en chiseled copper brillant, fenêtres en copper grate, garde-corps en copper bars.",
+                      "Détaille : copper bulbs comme lampes (s\u0027allument/s\u0027éteignent au pulse redstone, sans alimentation continue), copper chains pour suspendre des lanternes, copper chests pour le stockage thématique."
+                  ],
+        "tip":  "Mélange volontairement blocs cirés et non cirés : les non cirés continueront d\u0027évoluer dans le temps et donneront à ta base un aspect \u0027vivant\u0027 qui patine d\u0027année en année. Un Lightning Rod placé près du cuivre non ciré, frappé par la foudre, dé-oxyde aléatoirement le cuivre non ciré autour — un effet de patine maîtrisé.",
+        "reward":  "Une palette de construction inédite à 4 teintes, une base au style fort (steampunk/ancien/Atlantide), et des éclairages redstone propres via les copper bulbs."
+    },
+    {
+        "title":  "Une porte secrète flush (Jeb Door) cachée dans ton mur",
+        "category":  "Redstone esthétique",
+        "novelty":  "La redstone fait peur, mais une porte secrète qui se fond DANS le mur est l\u0027un des projets les plus gratifiants et \u0027magiques\u0027 du jeu. Avec le copper bulb et les sculk sensors récents, on peut désormais la cacher et la déclencher sans levier visible — un effet \u0027sésame\u0027 qui impressionne tout le monde.",
+        "difficulty":  "Avancé",
+        "version":  "Classique (pistons), modernisable avec Copper Bulb (1.21) et Sculk Sensor (1.19)",
+        "bedrockNote":  "Les Jeb Doors fonctionnent sur Bedrock/PS5, mais légèrement plus lentement que sur Java car Bedrock gère les ticks de pistons différemment. Copper bulbs et sculk sensors (et calibrated sculk sensors) sont bien présents sur Bedrock.",
+        "steps":  [
+                      "Choisis un mur de 2 de large minimum. Une Jeb Door utilise deux jeux de pistons : un qui pousse les blocs vers l\u0027avant, un second qui les pousse latéralement pour qu\u0027ils s\u0027alignent à plat (flush) avec le mur.",
+                      "Place sticky pistons + blocs de façade identiques au mur pour que la porte soit invisible une fois fermée. Câble la redstone derrière le mur (redstone dust, redstone torch, observers selon le design).",
+                      "Teste d\u0027abord avec un simple levier pour valider la mécanique avant de cacher le déclencheur.",
+                      "Cache le déclencheur : remplace le levier par un sculk sensor (s\u0027ouvre quand tu marches/sautes à un endroit précis) OU un copper bulb utilisé comme mémoire d\u0027état dans un circuit à observer.",
+                      "Habille le tout : aucune redstone visible, mur uniforme. Ajoute un tapis ou un bloc \u0027mot de passe\u0027 sur lequel marcher."
+                  ],
+        "tip":  "Pour un déclencheur vraiment discret, mets le sculk sensor sous le sol recouvert d\u0027un tapis (carpet) : le tapis laisse passer la détection de vibration mais cache le capteur. Personne ne devinera comment ta porte s\u0027ouvre.",
+        "reward":  "Une entrée secrète invisible, la satisfaction d\u0027avoir dompté la redstone, et une base sécurisée façon film d\u0027espionnage."
+    },
+    {
+        "title":  "Terraforme une montagne ou une rivière à la main",
+        "category":  "Terraformation / Paysagisme",
+        "novelty":  "On construit des bâtiments mais on oublie le DÉCOR. Terraformer (remodeler le terrain : monter une montagne, creuser un lac, sculpter une rivière) transforme ta base d\u0027un cube posé sur du plat à un lieu qui semble vivant. C\u0027est un type de projet zen, créatif et infini que beaucoup n\u0027essaient jamais en survie.",
+        "difficulty":  "Avancé",
+        "version":  "Classique (le Happy Ghast de 2025 facilite énormément le travail en hauteur)",
+        "bedrockNote":  "100% faisable en survie sur Bedrock/PS5, sans commandes. Pas de WorldEdit en survie console — c\u0027est du manuel. Astuce console : utilise le Happy Ghast comme plateforme volante pour façonner les hauteurs.",
+        "steps":  [
+                      "Choisis ta cible : une colline derrière ta base, un lac, ou une rivière qui serpente jusqu\u0027à ta porte. Marque le contour au sol avec un bloc contrastant (laine colorée) avant de creuser/empiler.",
+                      "Stocke beaucoup de matière : terre, pierre, deepslate, et de quoi varier la surface (herbe, gravier, leaf litter).",
+                      "Travaille par \u0027couches\u0027 et en pente naturelle : évite les murs droits de 1 bloc. Casse les angles, varie les hauteurs de +/- 1-2 blocs pour un rendu organique.",
+                      "Habille la surface : mélange grass block, podzol, coarse dirt, leaf litter et fougères pour casser la monotonie. Plante des arbres de tailles différentes.",
+                      "Finition eau : pour une rivière, creuse un lit irrégulier, varie sa largeur, ajoute des galets (cobblestone/gravier) sur les berges et des firefly bushes pour la vie nocturne."
+                  ],
+        "tip":  "La règle d\u0027or du terraforming naturel : JAMAIS de bordure droite à 90°. Quand tu poses ta dernière couche d\u0027herbe, retire 1 bloc par-ci, ajoute 1 bloc par-là de façon aléatoire pour \u0027briser\u0027 les contours. C\u0027est ce qui sépare un terrain \u0027fait main qui se voit\u0027 d\u0027un terrain crédible.",
+        "reward":  "Une base intégrée à un paysage crédible, un savoir-faire artistique réutilisable, et un projet relaxant sans fin."
+    },
+    {
+        "title":  "Un coin forêt vivante : leaf litter, fleurs sauvages, lucioles",
+        "category":  "Ferme décorative / Aménagement paysager",
+        "novelty":  "Les blocs déco de \u0027Spring to Life\u0027 (leaf litter, wildflowers, firefly bush) sont récents et beaucoup de joueurs ne les ont jamais posés. Ils donnent enfin de la TEXTURE au sol et de la vie nocturne (lucioles). Aménager un sous-bois ou un jardin sauvage est un projet déco rapide et hyper satisfaisant qui rajeunit instantanément une vieille base.",
+        "difficulty":  "Facile",
+        "version":  "1.21.70 \u0027Spring to Life\u0027 (sortie 25 mars 2025)",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Leaf litter : jusqu\u0027à 4 morceaux par bloc. Firefly bush : émet des particules de lucioles à un niveau de lumière de 13 ou moins (donc la nuit), jusqu\u0027à 5 blocs autour.",
+        "steps":  [
+                      "Récolte les blocs : leaf litter dans les forêts/dark forests/wooded badlands, wildflowers dans les forêts de bouleaux et meadows, firefly bush dans les marais et près des rivières.",
+                      "Choisis une zone près de ta base (lisière, berge, cour intérieure) à transformer en sous-bois.",
+                      "Tapisse le sol de leaf litter en quantités variables (1 à 4 morceaux par bloc) pour un rendu naturel et inégal — n\u0027en mets pas partout pareil.",
+                      "Parsème des wildflowers dans les clairières (elles attirent les abeilles et se multiplient à la farine d\u0027os) et ajoute quelques fallen trees pour l\u0027effet \u0027forêt ancienne\u0027.",
+                      "Plante des firefly bushes près de l\u0027eau ou dans les coins ombragés : la nuit, elles diffusent des particules de lucioles jusqu\u0027à 5 blocs — magie garantie."
+                  ],
+        "tip":  "Combine firefly bushes + un point d\u0027eau + des fallen trees couverts de pale moss pour créer un coin de marais féérique. Et place quelques leaf litter SOUS les arbres existants : ça donne instantanément l\u0027impression que les feuilles tombent réellement de la canopée.",
+        "reward":  "Un environnement déco vivant et texturé, des lucioles nocturnes, un aimant à abeilles, et une base qui paraît habiter un vrai écosystème."
+    },
+    {
+        "title":  "Le mur lumineux animé en Copper Bulbs (redstone esthétique)",
+        "category":  "Redstone esthétique / Éclairage",
+        "novelty":  "Le Copper Bulb garde son état (allumé/éteint) sans alimentation continue, ce qui en fait le bloc parfait pour des panneaux lumineux, des horloges visuelles ou des murs animés. Utiliser la redstone pour la BEAUTÉ plutôt que la machinerie est une approche que peu de joueurs explorent — et c\u0027est spectaculaire la nuit.",
+        "difficulty":  "Avancé",
+        "version":  "1.21 \u0027Tricky Trials\u0027 (copper bulb introduit), enrichi par 1.21.111 \u0027The Copper Age\u0027 (copper torches et plus de variantes)",
+        "bedrockNote":  "Copper bulbs disponibles sur Bedrock/PS5. Particularité : la luminosité baisse avec l\u0027oxydation (Normal 15, Exposed 12, Weathered 8, Oxidized 4), ce qui te donne un dégradé d\u0027intensité gratuit pour jouer sur l\u0027ambiance. Sur Bedrock, le bulb ne bascule que sur le tick de redstone consommateur (subtilité de timing).",
+        "steps":  [
+                      "Récolte du cuivre et craft une série de copper bulbs. Garde-en certains à différents stades d\u0027oxydation pour avoir plusieurs intensités lumineuses.",
+                      "Décide d\u0027un motif : une fresque pixel-art lumineuse, une enseigne, ou un mur \u0027qui respire\u0027. Dessine d\u0027abord la grille sur papier ou en blocs neutres.",
+                      "Place les copper bulbs selon le motif et câble-les derrière le mur. Rappelle-toi : un pulse les bascule on/off, ils n\u0027ont pas besoin d\u0027alim continue.",
+                      "Pour l\u0027animation, ajoute une horloge redstone (observer + bloc, ou comparateur en boucle) qui envoie des pulses réguliers pour faire clignoter/défiler des sections.",
+                      "Combine avec un sculk sensor ou un lightning rod pour des effets réactifs (le mur s\u0027allume quand tu approches, ou clignote pendant un orage)."
+                  ],
+        "tip":  "Empile un copper bulb non ciré derrière un copper grate (la grille) : tu obtiens un effet de lumière tamisée \u0027industrielle\u0027 superbe. Et comme l\u0027oxydation baisse la luminosité (15/12/8/4), tu peux créer un dégradé de brillance simplement en cirant les bulbs à des stades différents.",
+        "reward":  "Un éclairage architectural unique, une enseigne/fresque animée, et la maîtrise de la redstone décorative — un domaine où peu de joueurs s\u0027aventurent."
+    },
+    {
+        "title":  "Intègre une chambre de défi (Trial Chamber) à ta base",
+        "category":  "Donjon / Construction intégrée",
+        "novelty":  "Les Trial Chambers sont la grande structure de 1.21, avec trial spawners, vaults et la Mace. Plutôt que de juste la piller et l\u0027oublier, l\u0027objectif est d\u0027en intégrer une à ta base (ou d\u0027en reproduire l\u0027esthétique tuff/copper) comme arène de farming réutilisable — un usage que peu exploitent. Ça donne une source d\u0027XP et de butin à répétition + un superbe décor.",
+        "difficulty":  "Avancé",
+        "version":  "1.21 \u0027Tricky Trials\u0027 (sortie 13 juin 2024)",
+        "bedrockNote":  "Trial chambers, trial spawners, vaults et Mace sont sur Bedrock/PS5. Les trial spawners sont réutilisables (cooldown) et les ominous vaults nécessitent une Ominous Bottle / Bad Omen. La Mace inflige 6 dégâts de base sur Bedrock (équivalent épée en pierre), boostés massivement par le smash attack en chute.",
+        "steps":  [
+                      "Localise une Trial Chamber (génère dans le deepslate ; salle de départ entre Y -40 et -20 environ). Explore-la et repère les trial spawners et les vaults.",
+                      "Récupère la Mace : il te faut un Heavy Core (loot rare des Ominous Vaults, ~7,5% par ouverture) + un Breeze Rod (drop du Breeze). Combine-les dans la table de craft.",
+                      "Fabrique des Trial Keys / Ominous Keys en vidant les spawners, et ouvre les vaults (un vault = un loot par joueur, ne se re-pille pas avec la même clé).",
+                      "Crée un accès depuis ton Nether Hub ou ta base vers la chambre, et aménage-la en arène de farm : éclaire les couloirs, sécurise les retours, garde les trial spawners actifs pour de l\u0027XP/butin régulier.",
+                      "Optionnel : reproduis l\u0027esthétique (tuff bricks, chiseled tuff, copper) dans une aile de ta base pour un look \u0027donjon\u0027 cohérent même hors de la chambre d\u0027origine."
+                  ],
+        "tip":  "Pour viser le meilleur butin (et le Heavy Core), déclenche le mode \u0027Ominous\u0027 : bois une Ominous Bottle (ou prends l\u0027effet Bad Omen) AVANT d\u0027activer un trial spawner — il devient un Ominous Trial Spawner, plus dur mais avec des Ominous Vaults au loot bien supérieur.",
+        "reward":  "La Mace (arme aux smash attacks dévastateurs en chute), une source d\u0027XP/butin réutilisable, et une arène-donjon spectaculaire reliée à ta base."
+    },
+    {
+        "title":  "Un Pale Garden privé : ton jardin hanté de pale oak",
+        "category":  "Construction thématique / Biome déco",
+        "novelty":  "Le Pale Garden (biome blafard avec le Creaking, mob qui ne bouge que quand tu ne le regardes pas) est l\u0027un des ajouts les plus atmosphériques récents. Recréer ou aménager un jardin pâle privé — bois de pale oak, pale moss, hanging moss — donne un coin gothique/halloween permanent unique à ton monde. Très peu de joueurs s\u0027en servent comme thème déco.",
+        "difficulty":  "Moyen",
+        "version":  "\u0027The Garden Awakens\u0027 (déc. 2024, Bedrock 1.21.50)",
+        "bedrockNote":  "Le Pale Garden, le pale oak, la pale moss, le hanging moss, les eyeblossoms, les resin blocks et le Creaking sont sur Bedrock/PS5. Le Creaking ne peut être \u0027tué\u0027 qu\u0027en détruisant son Creaking Heart (dans un pale oak) ; il se fige tant que tu le regardes.",
+        "steps":  [
+                      "Trouve un Pale Garden (variante rare de la dark forest). Récolte du pale oak (bois et feuilles), de la pale moss, du hanging moss et des pale oak saplings.",
+                      "Si tu veux un Creaking Heart pour la déco/ambiance, repère le pale oak qui l\u0027abrite.",
+                      "De retour à ta base, délimite une parcelle \u0027jardin pâle\u0027 : sol en pale moss, arbres replantés via les saplings, hanging moss suspendu aux branches.",
+                      "Joue l\u0027ambiance gothique : peu de lumière, accents en blackstone/deepslate, clôtures en pale oak, eyeblossoms pour la touche surnaturelle.",
+                      "Ajoute des détails : chemins en pale oak planks, lanternes faibles, et garde quelques zones sombres pour l\u0027atmosphère (attention aux mobs hostiles)."
+                  ],
+        "tip":  "Le Creaking Heart placé manuellement émet une faible lumière et fait des bruits inquiétants : c\u0027est un objet déco d\u0027ambiance redoutable pour un manoir hanté. Et comme le Creaking se fige quand on le regarde, tu peux en \u0027garder\u0027 un comme statue vivante gardienne... tant que personne ne détourne le regard.",
+        "reward":  "Un jardin/manoir hanté unique à l\u0027esthétique inédite, des matériaux de construction rares (pale oak, pale moss, resin), et une ambiance qu\u0027aucun autre biome ne donne."
+    },
+    {
+        "title":  "La ferme décorative-utile : verger, rucher et potager mis en scène",
+        "category":  "Ferme décorative",
+        "novelty":  "Une ferme n\u0027est pas qu\u0027une boîte à rendement. Mettre en SCÈNE tes cultures (allées, clôtures, épouvantail, ruches, mangeoires) transforme une corvée en pièce maîtresse de ta base. Avec les nouveaux blocs déco (wildflowers attire-abeilles, leaf litter, fallen trees), tu peux faire un verger crédible — un projet cosy que beaucoup négligent au profit du pur rendement.",
+        "difficulty":  "Facile",
+        "version":  "Classique, enrichi par \u0027Spring to Life\u0027 (1.21.70, 2025) pour la déco",
+        "bedrockNote":  "Tout disponible sur Bedrock/PS5. Les abeilles, ruches, et wildflowers (qui attirent les abeilles et se bonemealent) fonctionnent identiquement. Les variantes chaud/froid de mobs de Spring to Life peuplent joliment une ferme.",
+        "steps":  [
+                      "Délimite la ferme avec des allées : chemins en dirt path, bordures en clôtures ou murets de pierre, pour structurer l\u0027espace au lieu d\u0027un champ brut.",
+                      "Organise par parcelles thématiques : potager (blé/carottes/pommes de terre/betteraves), verger (arbres + abeilles), et coin animalier (enclos décorés).",
+                      "Installe le rucher : pose des wildflowers pour attirer les abeilles, place 2-3 ruches/beehives, et entoure-les d\u0027un petit verger fleuri.",
+                      "Décore : épouvantail (armor stand + citrouille + foin), mangeoires, tonneaux, lanternes sur poteaux, leaf litter sur les allées, fallen trees en lisière.",
+                      "Anime la scène avec des animaux aux nouvelles variantes (vaches/cochons/poules chaud-froid de Spring to Life) dans des enclos soignés."
+                  ],
+        "tip":  "Place tes ruches orientées vers un parterre de wildflowers et bonemeal-les : les abeilles font la navette et produisent du miel plus vite tout en animant visuellement le décor. Récolte le miel avec un campfire SOUS la ruche pour éviter de te faire piquer — propre et déco à la fois.",
+        "reward":  "Une ferme à la fois productive et magnifique, du miel/de la cire, des cultures, et un cœur de base cosy qui donne envie d\u0027y revenir."
+    },
+    {
+        "title":  "Nettoyer ta première Trial Chamber",
+        "category":  "Exploration et combat de structure",
+        "novelty":  "Si tu reviens d\u0027un monde d\u0027avant juin 2024, cette structure n\u0027existait peut-etre pas encore quand tu y jouais : c\u0027est un donjon souterrain entier construit pour le combat, avec un loot qu\u0027on ne trouve nulle part ailleurs. C\u0027est l\u0027objectif d\u0027entree ideal pour relancer la machine sans repartir de zero.",
+        "difficulty":  "Moyen",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "Disponible sur Bedrock/PS5 depuis la 1.21.0 (juin 2024). Les Trial Spawners scalent avec le nombre de joueurs proches : en solo la difficulte est calibree pour une personne. NB : sur Bedrock comme sur Java les chambres genere dans tout monde dont les chunks sont neufs ; si ton monde est ancien, explore une zone jamais visitee.",
+        "steps":  [
+                      "Procure-toi des outils sur ton monde actuel et descends miner dans l\u0027Overworld : la salle de depart genere entre Y=-40 et Y=-20, mais la majorite des salles se trouve entre Y=-20 et Y=0 (c\u0027est la tranche la plus productive a explorer).",
+                      "Repere les murs en cuivre taille et en tuff : c\u0027est la signature visuelle d\u0027une Trial Chamber. Si tu galeres a en trouver une, explore des chunks neufs ou utilise un localisateur de structure par seed.",
+                      "Active un Trial Spawner en t\u0027approchant : il fait apparaitre des vagues de mobs. Tue-les tous ; une fois les vagues terminees le spawner ejecte une Trial Key (cle normale).",
+                      "Cherche les Vaults (coffres-voutes) repartis dans la structure et insere tes cles pour recuperer le loot.",
+                      "Garde des blocs, de la nourriture et un lit pose pres de l\u0027entree comme point de reapparition au cas ou."
+                  ],
+        "tip":  "Les Breeze (le nouveau mob venteux des chambres) tirent des charges de vent qui te repoussent : place-toi dos a un mur pour ne pas etre ejecte dans le vide ou la lave, et recupere leurs Wind Charges au sol, elles te serviront plus tard pour les smash attacks a la masse.",
+        "reward":  "Du loot exclusif (disques, modeles d\u0027ornement d\u0027armure, trident, pommes dorees) et surtout la familiarisation avec la mecanique-cle pour debloquer la Masse plus tard."
+    },
+    {
+        "title":  "Declencher un Ominous Trial",
+        "category":  "Combat avance de structure",
+        "novelty":  "Beaucoup de joueurs font une chambre en mode normal et passent a cote de la vraie raison d\u0027y aller : la version \u0027maudite\u0027 du donjon, bien plus dure, qui ouvre les coffres-voutes les plus rares du jeu. C\u0027est un cran de difficulte que tu n\u0027as probablement jamais touche.",
+        "difficulty":  "Avance",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Depuis la 1.21, le Bad Omen ne s\u0027obtient plus en tuant un capitaine de raid : il faut BOIRE une Ominous Bottle (lachee par un capitaine de pillards hors raid, ou trouvee dans une Vault normale).",
+        "steps":  [
+                      "Recupere d\u0027abord une Ominous Bottle : soit dans une Vault normale d\u0027une chambre, soit en tuant un capitaine de pillards (illageois avec une banniere) hors d\u0027un raid.",
+                      "Une fois DANS la Trial Chamber, bois l\u0027Ominous Bottle pour gagner l\u0027effet Bad Omen.",
+                      "Active alors un Trial Spawner : avec le Bad Omen, il devient un Ominous Trial Spawner et envoie des vagues plus nombreuses et plus dures.",
+                      "Survis aux vagues : a la fin d\u0027un Ominous Trial, le spawner ejecte une Ominous Trial Key (les ominous spawners donnent une cle ominous a la cle).",
+                      "Utilise ces Ominous Keys sur les Ominous Vaults (les coffres-voutes decores differemment) pour le meilleur loot."
+                  ],
+        "tip":  "Mange un golden apple AVANT de boire l\u0027Ominous Bottle et prepare des potions de soin : les vagues ominous peuvent t\u0027enchainer si tu n\u0027as pas de marge de vie. Combats pres d\u0027un mur pour gerer les Breeze qui te repoussent.",
+        "reward":  "Acces aux Ominous Vaults, qui contiennent les enchantements de masse (Density, Breach, Wind Burst) et le Heavy Core, introuvables ailleurs en survie."
+    },
+    {
+        "title":  "Enchanter ta Masse a fond",
+        "category":  "Optimisation d\u0027equipement",
+        "novelty":  "Trois enchantements existent UNIQUEMENT pour la masse et ne s\u0027obtiennent que dans les Ominous Vaults : impossible de les acheter a un villageois ou de les sortir d\u0027une table. C\u0027est une chasse au loot que tu n\u0027as forcement jamais faite si tu n\u0027as pas explore les chambres maudites.",
+        "difficulty":  "Expert",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "Sur Bedrock/PS5, Density, Breach et Wind Burst ne s\u0027obtiennent qu\u0027en livres enchantes via les Ominous Vaults (ni librairie villageois, ni peche, ni table d\u0027enchantement). Wind Burst est le plus rare (~5,5% par voute ominous) et son effet est reduit par l\u0027armure en netherite sur Bedrock (resistance au knockback), contrairement a Java ou c\u0027est Blast Protection qui le reduit.",
+        "steps":  [
+                      "Farm repete des Ominous Vaults pour recuperer les livres : Density (jusqu\u0027a V, +degats par bloc chute), Breach (jusqu\u0027a IV, ignore une part de l\u0027armure), ou Wind Burst (jusqu\u0027a III, te relance en l\u0027air).",
+                      "Choisis ton orientation : Density pour le burst max, ou Breach pour percer les mobs/joueurs lourdement armures (un seul des deux ; ils sont mutuellement exclusifs entre eux et avec Smite/Bane).",
+                      "Applique aussi Unbreaking et Mending via enclume pour la durabilite (Fire Aspect est aussi compatible avec la masse).",
+                      "Si tu decroches Wind Burst, entraine-toi a enchainer les smash attacks : chaque smash reussi te propulse vers le haut pour reecraser."
+                  ],
+        "tip":  "Pour viser une voute ominous specifique, accumule plusieurs Ominous Keys avant de partir et ouvre-en plusieurs d\u0027affilee : le farm de livres demande souvent des dizaines d\u0027ouvertures.",
+        "reward":  "Une Masse de fin de jeu capable de one-shot la plupart des mobs et un combo aerien Wind Burst spectaculaire."
+    },
+    {
+        "title":  "Invoquer et terrasser le Wither",
+        "category":  "Boss",
+        "novelty":  "Un classique, mais souvent jamais fait en solo proprement. Sur Bedrock le Wither est nettement plus costaud que sur Java, donc meme un veteran y trouve un vrai defi. La recompense (la Nether Star) debloque le beacon, un objet qui change le confort de ta base.",
+        "difficulty":  "Avance",
+        "version":  "Classique",
+        "bedrockNote":  "Sur Bedrock/PS5 le Wither a plus de PV qu\u0027en Java : 300 en Facile, 450 en Normal, 600 en Difficile (Java reste a 300 quelle que soit la difficulte). Astuce Bedrock : on peut le coincer dans un plafond de bedrock irregulier (toit du Nether) ou il ne peut pas te toucher.",
+        "steps":  [
+                      "Farm 3 tetes de wither squelette dans une forteresse du Nether (taux de base ~2,5% ; Looting aide plus sur Bedrock, jusqu\u0027a 8,5% avec Looting III contre 5,5% en Java).",
+                      "Recupere 4 blocs de soul sand ou soul soil.",
+                      "Construis le T : 4 blocs de sable des ames en T (la barre verticale + la barre horizontale du haut), puis pose les 3 tetes sur la ligne du haut pour invoquer le boss.",
+                      "Combats-le dans un espace prepare (mur d\u0027obsidienne, potions de soin, golden apples) ou exploite le plafond de bedrock du Nether pour l\u0027immobiliser.",
+                      "Sous 50% de PV il passe en armure (immunise aux projectiles) : passe en melee a ce moment."
+                  ],
+        "tip":  "Mange une Notch Apple (golden apple enchantee) ou bois Resistance avant le combat : le Wither inflige l\u0027effet Wither qui empeche la regeneration, et sa charge initiale est explosive.",
+        "reward":  "La Nether Star pour crafter un beacon (Vitesse, Force, Saut, Regeneration autour de ta base), plus la satisfaction d\u0027avoir battu un des boss les plus durs du jeu."
+    },
+    {
+        "title":  "Re-tuer l\u0027Ender Dragon",
+        "category":  "Boss",
+        "novelty":  "Tu l\u0027as sans doute deja battu une fois pour \u0027finir\u0027 le jeu, mais le RESPAWN est une mecanique que peu de gens essaient. Refaire le combat volontairement, en chronometrant ou en mode no-armure, transforme une corvee en vrai defi de skill.",
+        "difficulty":  "Moyen",
+        "version":  "Classique",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Le respawn fonctionne en posant 4 End Crystals sur les bords du portail de sortie. La recette End Crystal est identique a Java : 7 verre + 1 Eye of Ender + 1 Ghast Tear par cristal (soit 28 verre, 4 Eyes, 4 Tears pour les 4).",
+        "steps":  [
+                      "Reviens dans l\u0027End sur ton monde existant (le portail principal).",
+                      "Crafte 4 End Crystals (7 verre + 1 Eye of Ender + 1 Ghast Tear chacun).",
+                      "Pose un crystal au centre de chacun des 4 cotes du portail de sortie en bedrock : le dragon reapparait (et les cristaux explosent).",
+                      "Detruis d\u0027abord les End Crystals au sommet des tours d\u0027obsidienne (ils soignent le dragon) ; ceux en cage de fer doivent etre casses a la main/pioche, monte avec des scaffoldings.",
+                      "Attaque la tete (les degats max) a l\u0027arc en vol et a la melee quand il se pose sur le perchoir central."
+                  ],
+        "tip":  "Pose un lit (pour le coffre) et un coffre de secours juste a cote du portail : dans l\u0027End le lit ne sert pas de point de reapparition (il explose), donc garde plutot du stuff de rechange dans le coffre pour revenir vite equipe apres une mort.",
+        "reward":  "De l\u0027XP massive, des Dragon\u0027s Breath (pour les potions persistantes) et le plaisir de te re-tester sur un combat que tu croyais \u0027fini\u0027."
+    },
+    {
+        "title":  "Defi hardcore : une vie, un monde",
+        "category":  "Defi auto-impose",
+        "novelty":  "Le frisson du hardcore : une seule vie, pas de respawn. Le mode est desormais officiel sur Bedrock/PS5, donc tu peux le vivre \u0027pour de vrai\u0027 sans bidouille de regle maison. Chaque combat redevient un enjeu reel, ce que la survie classique a perdu pour un joueur experimente.",
+        "difficulty":  "Expert",
+        "version":  "Mode Hardcore officiel Bedrock",
+        "bedrockNote":  "Le mode Hardcore est OFFICIELLEMENT sorti sur Bedrock/PS5 depuis l\u0027update \u0027Bundles of Bravery\u0027 (1.21.40, octobre 2024) : a la creation du monde, active le mode Hardcore (difficulte Difficile verrouillee, une seule vie, monde perdu a la mort). Comme ce mode s\u0027active a la creation et ne peut pas etre applique a un monde existant, ce defi se lance dans un NOUVEAU monde dedie.",
+        "steps":  [
+                      "Cree un nouveau monde et active le mode Hardcore dans les parametres de creation (la difficulte se verrouille sur Difficile).",
+                      "Donne-toi un objectif de run clair (battre le Wither, finir une Trial Chamber, vaincre le dragon) pour que la pression ait un sens.",
+                      "Joue prudemment : nourriture toujours pleine, golden apples en poche, pas de saut dans le vide pour la masse au-dessus de la lave.",
+                      "Si tu meurs, le monde passe en spectateur : tu peux l\u0027archiver comme souvenir avant d\u0027en relancer un."
+                  ],
+        "tip":  "Si tu prefere garder ton monde principal, tu peux simuler le hardcore dessus : difficulte Difficile + regle perso \u0027a la mort, j\u0027archive le dossier monde\u0027. Mais le vrai mode Hardcore (nouveau monde) est plus pur car il rend la mort definitive automatiquement.",
+        "reward":  "L\u0027adrenaline retrouvee et un vrai sentiment d\u0027accomplissement : chaque heure jouee \u0027compte\u0027 a nouveau."
+    },
+    {
+        "title":  "Run no-armure jusqu\u0027au Wither ou au Dragon",
+        "category":  "Defi auto-impose",
+        "novelty":  "Battre un boss sans une seule piece d\u0027armure force a maitriser le positionnement, les potions et le timing au lieu de tanker betement. C\u0027est un challenge de skill pur qui reinvente des combats que tu trouves trop faciles.",
+        "difficulty":  "Expert",
+        "version":  "Regle maison",
+        "bedrockNote":  "Realisable entierement sur Bedrock/PS5 sans aucun element exclusif Java. Rappel Bedrock : le Wither y est plus dur (jusqu\u0027a 600 PV en Difficile), donc le no-armure y est encore plus exigeant qu\u0027en Java.",
+        "steps":  [
+                      "Choisis ta cible : Ender Dragon (plus accessible) ou Wither (tres dur sans armure).",
+                      "Compense l\u0027absence d\u0027armure par les consommables : potions de Resistance, de Soin instantane, de Force, lait pour retirer l\u0027effet Wither.",
+                      "Mise sur l\u0027esquive : pour le dragon, reste mobile et tire a l\u0027arc ; pour le Wither, exploite un abri (plafond de bedrock du Nether).",
+                      "Garde une golden apple enchantee pour les moments critiques."
+                  ],
+        "tip":  "La potion de Resistance (via beacon, ou potion Turtle Master pour Resistance + Lenteur) reduit enormement les degats et remplace en partie l\u0027armure : c\u0027est la cle d\u0027un no-armure reussi.",
+        "reward":  "Une maitrise reelle des mecaniques de combat (esquive, potions, kiting) et un trophee mental que peu de joueurs decrochent."
+    },
+    {
+        "title":  "Speedrun : Trial Chamber en moins de 10 minutes",
+        "category":  "Defi chronometre",
+        "novelty":  "Mettre un chrono transforme l\u0027exploration tranquille en course nerveuse. C\u0027est une facon de rejouer du contenu connu avec un objectif totalement neuf : l\u0027optimisation et l\u0027efficacite, pas la completion.",
+        "difficulty":  "Avance",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "Faisable sur Bedrock/PS5. Pas de timer in-game natif : utilise le chrono de ton telephone ou la fonction d\u0027enregistrement/horloge PS5. Le scaling des spawners reste calibre solo.",
+        "steps":  [
+                      "Prepare un kit leger optimise : epee/masse, arc + fleches, perles d\u0027ender pour te deplacer vite, nourriture.",
+                      "Lance le chrono a l\u0027entree de la chambre.",
+                      "Priorise un itineraire : enchaine les Trial Spawners sans backtrack, ouvre les Vaults sur le chemin.",
+                      "Objectif : tous les spawners normaux purges et un max de Vaults ouvertes avant la fin du chrono.",
+                      "Note ton temps et retente une autre chambre pour battre ton record."
+                  ],
+        "tip":  "Les perles d\u0027ender (Ender Pearls) permettent de franchir les salles a barreaux ou les fosses instantanement : c\u0027est l\u0027objet qui fait gagner le plus de temps dans un run de chambre.",
+        "reward":  "Un format rejouable a l\u0027infini avec progression personnelle mesurable, parfait pour des sessions courtes et intenses."
+    },
+    {
+        "title":  "Defi no-craft : survie au loot trouve",
+        "category":  "Defi auto-impose",
+        "novelty":  "T\u0027interdire la table de craft pendant une session te force a vivre uniquement du loot des structures, du troc et de l\u0027enchantement. Ca deplace completement la boucle de jeu vers l\u0027exploration et le combat, ce qui colle pile a l\u0027envie de decouvrir.",
+        "difficulty":  "Avance",
+        "version":  "Regle maison (boucle dopee par 1.21 Tricky Trials)",
+        "bedrockNote":  "Realisable sur Bedrock/PS5. Les Trial Chambers et le troc avec les Piglins (Nether) rendent ce defi viable car ils fournissent armes, armures et outils sans craft.",
+        "steps":  [
+                      "Range ou ignore ta table de craft pour la duree du defi.",
+                      "Source ton equipement par le loot : Trial Chambers (armes, trident), ruines de portail, troc Piglin.",
+                      "Utilise les Vaults comme principale source d\u0027armes et d\u0027armures enchantees.",
+                      "Fixe un objectif final atteignable sans craft (ex : t\u0027equiper entierement et battre un boss)."
+                  ],
+        "tip":  "Le troc avec les Piglins (jeter des lingots d\u0027or) reste autorise et te donne acces aux ender pearls, aux potions/resistances au feu et a l\u0027obsidienne sans rien crafter : c\u0027est ton \u0027magasin\u0027 du defi.",
+        "reward":  "Une redecouverte du jeu par l\u0027exploration pure et une vraie dependance excitante au hasard du loot."
+    },
+    {
+        "title":  "Affronter le Creaking dans le Pale Garden",
+        "category":  "Combat de mob unique",
+        "novelty":  "Biome et mob ajoutes fin 2024 : si ton monde est ancien, tu ne les as jamais vus. Le Creaking ne fonctionne comme AUCUN autre mob (il se fige quand tu le regardes), c\u0027est l\u0027experience de combat la plus depaysante du jeu recent.",
+        "difficulty":  "Moyen",
+        "version":  "1.21.50 The Garden Awakens",
+        "bedrockNote":  "Disponible sur Bedrock/PS5 depuis la 1.21.50 (decembre 2024). Le Pale Garden genere dans les nouveaux chunks : explore une zone non visitee de ton monde pour le trouver.",
+        "steps":  [
+                      "Explore des chunks neufs jusqu\u0027a un Pale Garden : biome gris pale, pale oak, mousse pale, eyeblossoms.",
+                      "La nuit, un Creaking Heart genere dans un pale oak fait apparaitre un Creaking.",
+                      "Approche-toi : tant que tu le regardes il est fige ; detourne le regard et il avance vers toi.",
+                      "Pour t\u0027en debarrasser pour de bon, trouve et casse le Creaking Heart qui le maintient (le Creaking est invincible tant que le coeur vit).",
+                      "Recolte la resine : frappe le Creaking protege, son Creaking Heart exsude alors 2 a 3 resin clumps a recuperer."
+                  ],
+        "tip":  "Le Creaking ne peut PAS etre tue frontalement tant que son coeur bat : ne perds pas de temps a le taper pour le detruire, traque directement le Creaking Heart (entre deux pale oak logs) et casse-le.",
+        "reward":  "De la resine pour des blocs decoratifs inedits (briques de resine, lampes) et l\u0027un des affrontements les plus originaux et tendus du jeu."
+    },
+    {
+        "title":  "Combo Masse + Wind Charge aerien",
+        "category":  "Maitrise de combat avancee",
+        "novelty":  "Une technique de skill que presque personne n\u0027exploite : utiliser les Wind Charges des Breeze pour te catapulter en l\u0027air et retomber en smash attack. C\u0027est du gameplay vertical pur, totalement absent de Minecraft avant la 1.21.",
+        "difficulty":  "Expert",
+        "version":  "1.21 Tricky Trials",
+        "bedrockNote":  "Disponible sur Bedrock/PS5. Les Wind Charges se ramassent en tuant des Breeze ou s\u0027obtiennent dans les Vaults. Combo encore plus puissant avec une masse Wind Burst (relance auto), elle aussi disponible sur Bedrock.",
+        "steps":  [
+                      "Stocke des Wind Charges (drop des Breeze ou loot de Vault).",
+                      "Lance une Wind Charge au sol sous tes pieds : l\u0027explosion de vent te propulse vers le haut.",
+                      "Au sommet de ta trajectoire, vise un mob et frappe avec la Masse (apres au moins 1,5 bloc de chute) pour declencher une smash attack.",
+                      "Avec une masse Wind Burst, chaque smash reussi te relance : enchaine les coups sans toucher le sol.",
+                      "Entraine-toi sur des mobs faibles avant de l\u0027utiliser en boss fight."
+                  ],
+        "tip":  "Le combo marche mieux dans un espace degage en hauteur : evite les plafonds bas qui coupent ta propulsion. Sur Bedrock, attention, l\u0027armure netherite reduit l\u0027effet Wind Burst et des Wind Charges (resistance au knockback), calibre tes attentes.",
+        "reward":  "Un style de combat aerien spectaculaire et des degats de burst enormes, qui rend chaque bagarre fun a executer."
+    },
+    {
+        "title":  "Construire un beacon de combat full-stat",
+        "category":  "Progression de fin de jeu",
+        "novelty":  "Recompense logique apres le Wither, mais souvent sous-exploitee : un beacon a pyramide maximale qui te donne Force OU Resistance + Regeneration transforme ta facon d\u0027aborder TOUS les combats suivants. C\u0027est l\u0027objectif qui relie les boss au reste de ta progression.",
+        "difficulty":  "Avance",
+        "version":  "Classique",
+        "bedrockNote":  "Entierement disponible sur Bedrock/PS5. Le beacon se crafte avec 1 Nether Star (du Wither) + 3 obsidienne + 5 verre. Pyramide complete = 4 niveaux (164 blocs de fer/or/emeraude/diamant/netherite).",
+        "steps":  [
+                      "Bats le Wither pour la Nether Star (voir l\u0027objectif dedie).",
+                      "Crafte le beacon (Nether Star + obsidienne + verre).",
+                      "Construis une pyramide a 4 niveaux (164 blocs de minerai en blocs) pour debloquer toutes les options de puissance.",
+                      "Pose le beacon au sommet, ouvre l\u0027interface et choisis l\u0027effet primaire (Force ou Resistance entre autres) puis l\u0027effet secondaire (Regeneration), en payant le cout en lingot/diamant/emeraude.",
+                      "Place ta base de combat/farm dans la portee du beacon."
+                  ],
+        "tip":  "Avec une pyramide a 4 niveaux, l\u0027effet secondaire peut etre regle sur Regeneration en plus d\u0027un effet primaire offensif : Force + Regeneration est le combo ideal pour farmer les Ominous Trials sans te ravitailler en potions.",
+        "reward":  "Des buffs permanents autour de ta base qui rendent les defis suivants (chambres, boss) nettement plus confortables et te poussent a enchainer."
+    }
+]

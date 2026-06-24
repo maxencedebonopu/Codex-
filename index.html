@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Le Codex — ton guide de quêtes Minecraft</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+<style>
+  :root{--bg:#0e1218;--panel:#161b24;--panel2:#1d2533;--line:rgba(255,255,255,.09);--tx:#e8eef5;--mut:#93a0b2;--dim:#6b7888;--green:#5ec46a;--accent:#5ec46a}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,Segoe UI,Roboto,sans-serif}
+  .px{font-family:'Press Start 2P',monospace;letter-spacing:.3px}
+  a{color:inherit}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap;position:sticky;top:0;background:var(--bg);z-index:5}
+  .brand{display:flex;align-items:center;gap:10px}
+  .logo{width:30px;height:30px;border-radius:7px;background:var(--green);display:flex;align-items:center;justify-content:center;font-size:16px}
+  .hstat{display:flex;align-items:center;gap:16px;font-size:12px;color:var(--mut);flex-wrap:wrap}
+  .bar{height:7px;background:#0b0f14;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+  .bar>i{display:block;height:100%;background:var(--green)}
+  .app{display:grid;grid-template-columns:248px 1fr 300px;gap:14px;padding:14px 18px;max-width:1280px;margin:0 auto;align-items:start}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .lab{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.6px;margin:0 0 9px}
+  .daily{background:var(--panel2);border:1px solid var(--green);border-radius:10px;padding:11px;margin-bottom:14px}
+  .fam{display:flex;align-items:center;gap:9px;font-size:13px;padding:8px 7px;border-radius:8px;cursor:pointer}
+  .fam:hover{background:var(--panel2)}
+  .fam .em{font-size:15px;width:20px;text-align:center}
+  .fam .nm{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .fam .ct{font-size:11px;color:var(--mut)}
+  .fam .fb{height:5px;margin-top:4px}
+  .btn{display:inline-flex;align-items:center;gap:7px;background:var(--panel2);border:1px solid var(--line);color:var(--tx);border-radius:9px;padding:9px 13px;font-size:13px;cursor:pointer;font-family:inherit}
+  .btn:hover{border-color:var(--green)}
+  .btn.go{background:var(--green);color:#06210b;border-color:var(--green);font-weight:600}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:11px}
+  .card{background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:12px;cursor:pointer;display:flex;flex-direction:column;gap:8px}
+  .card:hover{border-color:var(--green)}
+  .card.done{opacity:.62}
+  .chip{display:inline-flex;align-items:center;gap:4px;font-size:11px;padding:3px 8px;border-radius:999px;background:#0b0f14;border:1px solid var(--line);color:var(--mut)}
+  .ttl{font-size:14px;font-weight:600;line-height:1.35}
+  .row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .stepbar{display:flex;gap:3px;margin-top:2px}
+  .stepbar i{height:5px;flex:1;border-radius:2px;background:#0b0f14}
+  .stepbar i.on{background:var(--green)}
+  .step{display:flex;gap:10px;align-items:flex-start;padding:10px;border:1px solid var(--line);border-radius:9px;margin:7px 0;cursor:pointer;font-size:13.5px;line-height:1.5}
+  .step:hover{background:var(--panel2)}
+  .step.on{background:rgba(94,196,106,.10);border-color:rgba(94,196,106,.5)}
+  .box{width:18px;height:18px;border:2px solid var(--dim);border-radius:4px;flex:0 0 18px;margin-top:1px;display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--green)}
+  .step.on .box{border-color:var(--green)}
+  .why{background:var(--panel2);border-left:3px solid var(--green);border-radius:0 8px 8px 0;padding:10px 12px;font-size:13.5px;line-height:1.55;color:var(--mut);margin:10px 0}
+  .why b{color:var(--tx);font-weight:600}
+  .med{width:100%;aspect-ratio:1/1;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#8ec5f0}
+  .med canvas{display:block;width:100%;height:100%}
+  .jq{font-size:12.5px;color:var(--mut);padding:7px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .jq:hover{color:var(--tx)}
+  .ghost{display:flex;gap:10px;font-size:20px}
+  .ghost span{filter:grayscale(1);opacity:.4}
+  .ghost span.got{filter:none;opacity:1}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(40px);background:#142a18;border:1px solid var(--green);color:#bff0c9;padding:12px 18px;border-radius:10px;font-size:14px;opacity:0;transition:.35s;z-index:20;pointer-events:none}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  .crumb{font-size:12px;color:var(--mut);margin-bottom:10px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .crumb a{cursor:pointer;color:var(--mut)}
+  .crumb a:hover{color:var(--tx)}
+  .note{font-size:12px;color:var(--dim);line-height:1.5}
+  @media(max-width:980px){.app{grid-template-columns:1fr}.med{max-width:300px;margin:0 auto}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand"><span class="logo">📕</span><span class="px" style="font-size:14px">Le Codex</span><span class="note" style="margin-left:4px">ton guide Minecraft</span></div>
+  <div class="hstat">
+    <span id="h-streak">🔥 0 j</span>
+    <span>Niveau <b id="h-lvl" style="color:var(--tx)">1</b></span>
+    <span style="width:110px"><span class="bar"><i id="h-xp" style="width:0%"></i></span></span>
+    <span id="h-prog">0 / 23</span>
+  </div>
+</div>
+
+<div class="app">
+  <div class="panel" id="rail"></div>
+  <div class="panel" id="center"></div>
+  <div class="panel" id="side"></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="objectives.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+(function(){
+function arr(x){return Array.isArray(x)?x:(x==null||x===''?[]:[x])}
+var OBJ=(window.CODEX_OBJECTIVES||[]).map(function(o){return {
+  id:o.id,title:o.title,family:o.family,category:o.category,difficulty:o.difficulty,version:o.version,
+  bedrockNote:o.bedrockNote,novelty:o.novelty,steps:arr(o.steps),tip:o.tip,reward:o.reward,
+  reward3d:o.reward3d||null,prerequisites:arr(o.prerequisites),next:arr(o.next)
+}});
+var BYID={}; OBJ.forEach(function(o){BYID[o.id]=o});
+var FAMILIES=[['Combat & arme','⚔️'],['Structure & boss','🏰'],['Donjon & exploration','🗺️'],['Monture & ciel','🪂'],['Ferme & automatisation','🌾'],['Redstone & cuivre','🔧'],['Élevage & nature','🌱'],['Commerce & enchantements','💰'],['Construction & ambiance','🏗️'],['Visuel & déco','🎨'],['Défi & maîtrise','🔥']];
+function famEmoji(n){for(var i=0;i<FAMILIES.length;i++)if(FAMILIES[i][0]===n)return FAMILIES[i][1];return '⭐'}
+var DIFF={'Facile':{c:'#5ec46a',xp:10},'Moyen':{c:'#e6a52b',xp:20},'Avancé':{c:'#e2683c',xp:35},'Avance':{c:'#e2683c',xp:35},'Expert':{c:'#9a78ff',xp:50}};
+function dm(d){return DIFF[d]||{c:'#93a0b2',xp:15}}
+var R3EMOJI={portal:'🌀',mansion:'🏚️',cherry:'🌸',beacon:'🔦',happyghast:'☁️'};
+
+var KEY='mc_codex_v1';
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.quests)return s;}catch(e){} return null}
+var state=load();
+if(!state){state={version:1,profile:{xp:0},quests:{},streak:{days:0,last:null},daily:{id:null,date:null,reroll:false},world3d:{unlocked:[]}}}
+OBJ.forEach(function(o){ if(!state.quests[o.id]) state.quests[o.id]={steps:o.steps.map(function(){return false}),done:false,active:false};
+  while(state.quests[o.id].steps.length<o.steps.length)state.quests[o.id].steps.push(false); });
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function todayStr(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()}
+function diffDays(a,b){if(!a||!b)return 99;var pa=a.split('-'),pb=b.split('-');var da=new Date(+pa[0],+pa[1]-1,+pa[2]),db=new Date(+pb[0],+pb[1]-1,+pb[2]);return Math.round((db-da)/86400000)}
+function prereqDone(o){return o.prerequisites.every(function(p){return state.quests[p]&&state.quests[p].done})}
+function eligible(){return OBJ.filter(function(o){return !state.quests[o.id].done&&prereqDone(o)})}
+function hash(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return h}
+function pickDaily(force){
+  var t=todayStr();
+  if(!force&&state.daily.date===t&&state.daily.id&&BYID[state.daily.id]&&!state.quests[state.daily.id].done)return;
+  var el=eligible(); if(!el.length)el=OBJ.filter(function(o){return !state.quests[o.id].done});
+  if(!el.length){state.daily={id:null,date:t,reroll:false};return}
+  var idx=hash(t+(force?'r':''))%el.length;
+  if(force&&state.daily.id){var f=el.filter(function(o){return o.id!==state.daily.id});if(f.length)el=f;idx=hash(t+'r')%el.length;}
+  state.daily={id:el[idx].id,date:t,reroll:force?true:state.daily.reroll};
+}
+function markActivity(){var t=todayStr();var s=state.streak;if(s.last===t)return;var d=diffDays(s.last,t);if(s.last===null)s.days=1;else if(d===1)s.days++; s.last=t;}
+function totalDone(){var n=0;OBJ.forEach(function(o){if(state.quests[o.id].done)n++});return n}
+function level(){return 1+Math.floor(state.profile.xp/100)}
+function famProgress(f){var t=0,d=0;OBJ.forEach(function(o){if(o.family===f){t++;if(state.quests[o.id].done)d++}});return {d:d,t:t}}
+
+function completeQuest(id){
+  var q=state.quests[id],o=BYID[id]; if(q.done)return;
+  q.done=true; q.active=false; for(var i=0;i<q.steps.length;i++)q.steps[i]=true;
+  state.profile.xp+=dm(o.difficulty).xp;
+  if(o.reward3d&&state.world3d.unlocked.indexOf(o.reward3d)<0){state.world3d.unlocked.push(o.reward3d);if(MED&&MED.unlock)MED.unlock(o.reward3d);}
+  markActivity(); save();
+  toast('✅ Quête terminée : '+o.title+'  (+'+dm(o.difficulty).xp+' XP)');
+}
+function toggleStep(id,k){
+  var q=state.quests[id]; q.steps[k]=!q.steps[k]; markActivity();
+  var all=q.steps.length>0&&q.steps.every(function(b){return b});
+  if(all&&!q.done){completeQuest(id);} else { if(!all&&q.done)q.done=false; save(); }
+  render();
+}
+
+var view={mode:'today'};
+var R=document.getElementById('rail'),C=document.getElementById('center'),S=document.getElementById('side');
+
+function diffChip(d){return '<span class="chip" style="color:'+dm(d).c+';border-color:'+dm(d).c+'44">'+esc(d)+'</span>'}
+function cardHTML(o){var q=state.quests[o.id];var on=q.steps.filter(function(b){return b}).length;
+  return '<div class="card'+(q.done?' done':'')+'" data-act="open" data-id="'+o.id+'">'
+    +'<div class="ttl">'+(q.done?'✓ ':'')+esc(o.title)+'</div>'
+    +'<div class="row">'+diffChip(o.difficulty)+'<span class="chip">'+famEmoji(o.family)+' '+esc(o.family)+'</span>'+(o.reward3d?'<span class="chip">'+R3EMOJI[o.reward3d]+' récompense 3D</span>':'')+'</div>'
+    +'<div class="note">'+esc((o.reward||o.novelty||'').slice(0,90))+'…</div>'
+    +'<div class="stepbar">'+o.steps.map(function(_,i){return '<i class="'+(q.steps[i]?'on':'')+'"></i>'}).join('')+'</div>'
+    +'<div class="note" style="color:var(--dim)">'+(q.done?'Terminé':on+'/'+o.steps.length+' étapes')+' · '+esc(o.version)+'</div></div>'}
+
+function renderRail(){
+  var lvl=level(),xpIn=state.profile.xp%100;
+  var dq=BYID[state.daily.id];
+  var h='<div class="row" style="justify-content:space-between;margin-bottom:10px"><b>👤 Mon aventure</b><span class="note">Nv '+lvl+'</span></div>';
+  if(dq){h+='<div class="daily"><div class="note" style="color:var(--green);margin-bottom:5px">✨ Quête du jour</div>'
+    +'<div style="font-size:13px;font-weight:600;line-height:1.35">'+esc(dq.title)+'</div>'
+    +'<div class="row" style="margin-top:7px">'+diffChip(dq.difficulty)+'</div>'
+    +'<div class="row" style="margin-top:9px"><button class="btn go" data-act="open" data-id="'+dq.id+'">Voir la quête</button>'
+    +(state.daily.reroll?'':'<button class="btn" data-act="reroll">🎲</button>')+'</div></div>';}
+  h+='<p class="lab">Familles — ta progression</p>';
+  FAMILIES.forEach(function(f){var p=famProgress(f[0]);if(p.t===0)return;var pct=Math.round(p.d/p.t*100);
+    h+='<div class="fam" data-act="fam" data-id="'+esc(f[0])+'"><span class="em">'+f[1]+'</span><div style="flex:1;min-width:0"><div class="nm">'+esc(f[0])+'</div><div class="bar fb"><i style="width:'+pct+'%"></i></div></div><span class="ct">'+p.d+'/'+p.t+'</span></div>';});
+  R.innerHTML=h;
+}
+
+function renderCenter(){
+  var h='';
+  if(view.mode==='today'){
+    var dq=BYID[state.daily.id];
+    h+='<p class="lab">Aujourd\'hui</p>';
+    if(dq){h+='<div class="card" data-act="open" data-id="'+dq.id+'" style="border-color:var(--green);cursor:pointer">'
+      +'<div class="row">'+diffChip(dq.difficulty)+'<span class="chip">'+famEmoji(dq.family)+' '+esc(dq.family)+'</span><span class="chip">'+esc(dq.version)+'</span></div>'
+      +'<div class="ttl" style="font-size:17px">'+esc(dq.title)+'</div>'
+      +'<div class="note">'+esc(dq.novelty||dq.reward||'')+'</div>'
+      +'<div><button class="btn go" data-act="open" data-id="'+dq.id+'">Commencer le guide →</button></div></div>';}
+    var act=OBJ.filter(function(o){return state.quests[o.id].active&&!state.quests[o.id].done});
+    h+='<p class="lab" style="margin-top:16px">Quêtes en cours</p>';
+    if(act.length){h+='<div class="grid">'+act.map(cardHTML).join('')+'</div>';}
+    else{h+='<div class="note">Aucune quête active. Choisis la quête du jour ou parcours une famille à gauche pour t\'en assigner une.</div>';}
+    h+='<p class="lab" style="margin-top:16px">Continuer à explorer</p><div class="note">Clique une <b style="color:var(--tx)">famille</b> dans le panneau de gauche pour voir tous les objectifs et leurs fiches guidées.</div>';
+  } else if(view.mode==='family'){
+    var fam=view.family;var items=OBJ.filter(function(o){return o.family===fam});
+    h+='<div class="crumb"><a data-act="back">Aujourd\'hui</a> › <span>'+famEmoji(fam)+' '+esc(fam)+'</span></div>';
+    h+='<div class="grid">'+items.map(cardHTML).join('')+'</div>';
+  } else if(view.mode==='fiche'){
+    var o=BYID[view.id],q=state.quests[o.id];
+    h+='<div class="crumb"><a data-act="back">Aujourd\'hui</a> › <a data-act="fam" data-id="'+esc(o.family)+'">'+famEmoji(o.family)+' '+esc(o.family)+'</a> › <span>Fiche</span></div>';
+    h+='<div class="ttl" style="font-size:20px">'+esc(o.title)+'</div>';
+    h+='<div class="row" style="margin:10px 0">'+diffChip(o.difficulty)+'<span class="chip">'+famEmoji(o.family)+' '+esc(o.family)+'</span><span class="chip">🗓️ '+esc(o.version)+'</span>'+(o.reward3d?'<span class="chip" style="color:#7fd4ff">'+R3EMOJI[o.reward3d]+' récompense 3D</span>':'')+'</div>';
+    h+='<div class="why"><b>Pourquoi :</b> '+esc(o.novelty)+'</div>';
+    if(o.bedrockNote)h+='<div class="note" style="margin:-4px 0 10px">🎮 '+esc(o.bedrockNote)+'</div>';
+    if(o.prerequisites.length){h+='<div class="note" style="margin-bottom:8px">🔑 Prérequis : '+o.prerequisites.map(function(p){var po=BYID[p];return (state.quests[p]&&state.quests[p].done?'✓ ':'◻ ')+esc(po?po.title:p)}).join(' · ')+'</div>';}
+    h+='<p class="lab">Étapes guidées — clique pour cocher</p>';
+    h+=o.steps.map(function(st,i){return '<div class="step'+(q.steps[i]?' on':'')+'" data-act="step" data-id="'+o.id+'" data-k="'+i+'"><span class="box">'+(q.steps[i]?'✓':'')+'</span><span>'+esc(st)+'</span></div>'}).join('');
+    if(o.tip)h+='<div class="why" style="border-color:#e6a52b;border-left-color:#e6a52b"><b>💡 Astuce :</b> '+esc(o.tip)+'</div>';
+    h+='<div class="why" style="border-left-color:#57b0d2"><b>🎁 Récompense :</b> '+esc(o.reward)+'</div>';
+    h+='<div class="row" style="margin-top:12px">';
+    if(!q.done)h+='<button class="btn go" data-act="complete" data-id="'+o.id+'">Marquer comme terminé</button>';
+    else h+='<span class="chip" style="color:var(--green);border-color:var(--green)">✓ Terminé</span>';
+    if(!q.active&&!q.done)h+='<button class="btn" data-act="activate" data-id="'+o.id+'">+ Ajouter à mes quêtes</button>';
+    h+='</div>';
+    if(o.next.length){h+='<p class="lab" style="margin-top:18px">Et après ?</p>';
+      h+='<div class="grid">'+o.next.map(function(n){return BYID[n]?cardHTML(BYID[n]):''}).join('')+'</div>';}
+  }
+  C.innerHTML=h;
+}
+
+function renderSide(){
+  var h='<p class="lab">🌍 Ton monde</p><div class="med" id="med"></div>';
+  h+='<div class="note" style="margin:7px 0 14px;display:flex;justify-content:space-between"><span>Survie · Jour 247</span><span>'+state.world3d.unlocked.length+' débloqués</span></div>';
+  var act=OBJ.filter(function(o){return state.quests[o.id].active&&!state.quests[o.id].done});
+  h+='<p class="lab">📋 Quêtes actives</p>';
+  if(act.length)h+=act.map(function(o){return '<div class="jq" data-act="open" data-id="'+o.id+'">• '+esc(o.title)+'</div>'}).join('');
+  else h+='<div class="note">—</div>';
+  h+='<p class="lab" style="margin-top:14px">🎁 Récompenses 3D</p><div class="ghost">';
+  ['portal','mansion','cherry','beacon','happyghast'].forEach(function(k){h+='<span class="'+(state.world3d.unlocked.indexOf(k)>=0?'got':'')+'" title="'+k+'">'+R3EMOJI[k]+'</span>'});
+  h+='</div>';
+  S.innerHTML=h;
+  initMedallion();
+}
+
+function renderHeader(){
+  document.getElementById('h-lvl').textContent=level();
+  document.getElementById('h-xp').style.width=(state.profile.xp%100)+'%';
+  document.getElementById('h-prog').textContent=totalDone()+' / '+OBJ.length;
+  document.getElementById('h-streak').textContent='🔥 '+state.streak.days+' j';
+}
+
+function render(){renderHeader();renderRail();renderCenter();renderSide();save()}
+
+var T=document.getElementById('toast'),tt;
+function toast(m){T.textContent=m;T.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){T.classList.remove('show')},2600)}
+
+document.querySelector('.app').addEventListener('click',function(e){
+  var el=e.target.closest('[data-act]'); if(!el)return;
+  var a=el.getAttribute('data-act'),id=el.getAttribute('data-id');
+  if(a==='fam'){view={mode:'family',family:id};render()}
+  else if(a==='open'){if(!state.quests[id].done)state.quests[id].active=true;view={mode:'fiche',id:id};render()}
+  else if(a==='back'){view={mode:'today'};render()}
+  else if(a==='step'){toggleStep(id,+el.getAttribute('data-k'))}
+  else if(a==='complete'){completeQuest(id);render()}
+  else if(a==='activate'){state.quests[id].active=true;save();render()}
+  else if(a==='reroll'){pickDaily(true);save();render()}
+});
+
+/* ---------- Médaillon 3D ---------- */
+var MED=null;
+function initMedallion(){
+  var host=document.getElementById('med'); if(!host||!window.THREE)return;
+  var W=host.clientWidth||260,H=host.clientHeight||260;
+  var renderer=new THREE.WebGLRenderer({antialias:true});
+  renderer.setSize(W,H);renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+  renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;
+  host.innerHTML='';host.appendChild(renderer.domElement);
+  var scene=new THREE.Scene();var dayBg=new THREE.Color(0x8ec5f0),nightBg=new THREE.Color(0x0b1430);
+  scene.background=dayBg.clone();scene.fog=new THREE.Fog(0x9fc6f0,18,46);
+  var cam=new THREE.PerspectiveCamera(46,W/H,0.1,200);cam.position.set(13,10,14);cam.lookAt(0,2,0);
+  var hemi=new THREE.HemisphereLight(0xbcd8ff,0x5a7d3a,0.55);scene.add(hemi);
+  var sun=new THREE.DirectionalLight(0xffe7b0,1.9);sun.position.set(12,16,8);sun.castShadow=true;
+  sun.shadow.mapSize.set(1024,1024);sun.shadow.camera.left=-12;sun.shadow.camera.right=12;sun.shadow.camera.top=12;sun.shadow.camera.bottom=-12;sun.shadow.camera.far=60;sun.shadow.bias=-0.0007;sun.shadow.normalBias=0.03;scene.add(sun);
+  function fS(g,b,a,n){g.fillStyle=b;g.fillRect(0,0,16,16);for(var i=0;i<n;i++){g.fillStyle=a[(Math.random()*a.length)|0];g.fillRect((Math.random()*16)|0,(Math.random()*16)|0,1,1)}}
+  function tx(d){var c=document.createElement('canvas');c.width=16;c.height=16;d(c.getContext('2d'));var t=new THREE.CanvasTexture(c);t.magFilter=THREE.NearestFilter;t.minFilter=THREE.NearestFilter;t.encoding=THREE.sRGBEncoding;return t}
+  function st(t,o){return new THREE.MeshStandardMaterial(Object.assign({map:t,roughness:0.92},o||{}))}
+  var grassT=tx(function(g){fS(g,'#83b34a',['#79a843','#8dbd54','#6f9c3c'],55)}),dirtT=tx(function(g){fS(g,'#866043',['#74513a','#946b49'],45)}),logT=tx(function(g){g.fillStyle='#6d5639';g.fillRect(0,0,16,16);g.fillStyle='#5b472e';for(var x=1;x<16;x+=3)g.fillRect(x,0,1,16)}),leafT=tx(function(g){fS(g,'#4f8f33',['#447f2c','#5aa03b','#386b24'],60)}),plankT=tx(function(g){g.fillStyle='#b08a55';g.fillRect(0,0,16,16);g.fillStyle='#8a6a3c';for(var y=0;y<16;y+=5)g.fillRect(0,y,16,1)}),obsT=tx(function(g){fS(g,'#16121f',['#231c33','#2c2444'],45)}),briX=tx(function(g){g.fillStyle='#7e7e7e';g.fillRect(0,0,16,16);g.fillStyle='#565656';g.fillRect(0,7,16,1);g.fillRect(7,0,1,8)}),cherT=tx(function(g){fS(g,'#e7a6c4',['#dd8fb3','#f0b8d4'],60)}),diaT=tx(function(g){g.fillStyle='#3fb6c9';g.fillRect(0,0,16,16);for(var i=0;i<8;i++){g.fillStyle='#bff6fb';g.fillRect((Math.random()*14)|0,(Math.random()*14)|0,2,2)}});
+  var grassM=st(grassT),dirtM=st(dirtT),logM=st(logT),leafM=st(leafT),plankM=st(plankT),obsM=st(obsT),briM=st(briX),cherM=st(cherT),diaM=st(diaT),roofM=new THREE.MeshStandardMaterial({color:0x4b3422,roughness:0.95}),wool=new THREE.MeshStandardMaterial({color:0xeaeaea,roughness:0.9});
+  function bx(p,w,h,d,m,x,y,z,ns){var me=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);me.position.set(x,y,z);me.castShadow=!ns;me.receiveShadow=true;p.add(me);return me}
+  function glow(rgb,s){var c=document.createElement('canvas');c.width=c.height=64;var g=c.getContext('2d');var gr=g.createRadialGradient(32,32,0,32,32,32);gr.addColorStop(0,'rgba('+rgb+',1)');gr.addColorStop(.4,'rgba('+rgb+',.4)');gr.addColorStop(1,'rgba('+rgb+',0)');g.fillStyle=gr;g.fillRect(0,0,64,64);var sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(c),blending:THREE.AdditiveBlending,depthWrite:false,transparent:true}));sp.scale.set(s,s,1);return sp}
+  var ground=bx(scene,12,2,12,[dirtM,dirtM,grassM,dirtM,dirtM,dirtM],0,-1,0,true);ground.receiveShadow=true;
+  function tree(p,x,z,lm){bx(p,1,3.4,1,logM,x,1.7,z);bx(p,2.6,2.2,2.6,lm,x,4.2,z);bx(p,1.3,1.1,1.3,lm,x,5.6,z)}
+  tree(scene,-4,-3,leafM);tree(scene,4.2,-3.4,leafM);tree(scene,-4.4,3.6,leafM);
+  bx(scene,3.4,3,3.4,plankM,0.3,1.5,0.3);bx(scene,4,1,4,roofM,0.3,3.4,0.3);
+  var sheep=new THREE.Group();bx(sheep,0.8,0.6,0.5,wool,0,0.55,0);bx(sheep,0.36,0.4,0.34,wool,0,0.65,0.38);['0.24 0.14','-0.24 0.14','0.24 -0.14','-0.24 -0.14'].forEach(function(p){var a=p.split(' ');bx(sheep,0.16,0.3,0.16,wool,+a[0],0.15,+a[1])});sheep.position.set(2.4,0,2.6);scene.add(sheep);
+  var rev={};var revArr=[];
+  function reveal(x,z){var g=new THREE.Group();g.visible=false;g.scale.setScalar(0.001);g.position.set(x,0,z);g.userData={t:0,cur:0};scene.add(g);revArr.push(g);return g}
+  rev.portal=reveal(4.6,0.4);bx(rev.portal,0.6,4,0.6,obsM,0,2,-1.1);bx(rev.portal,0.6,4,0.6,obsM,0,2,1.1);bx(rev.portal,0.6,0.6,2.8,obsM,0,0.3,0);bx(rev.portal,0.6,0.6,2.8,obsM,0,3.7,0);var pi=new THREE.Mesh(new THREE.PlaneGeometry(2,3),new THREE.MeshStandardMaterial({color:0x4a1f9e,emissive:0x6a35d6,emissiveIntensity:1.2,side:THREE.DoubleSide}));pi.rotation.y=Math.PI/2;pi.position.set(0,2,0);rev.portal.add(pi);rev.portal.add((function(){var s=glow('150,90,240',3);s.position.set(0,2,0);return s})());
+  rev.mansion=reveal(-4.6,-0.2);bx(rev.mansion,4,4,4,briM,0,2,0);bx(rev.mansion,4.6,1,4.6,roofM,0,4.5,0);[[-1.7,-1.7],[1.7,-1.7],[-1.7,1.7],[1.7,1.7]].forEach(function(c){bx(rev.mansion,0.5,4,0.5,logM,c[0],2,c[1])});
+  rev.cherry=reveal(0.4,4.6);tree(rev.cherry,0,0,cherM);tree(rev.cherry,1.6,0.8,cherM);
+  rev.beacon=reveal(-2.4,2.6);bx(rev.beacon,1,1,1,diaM,0,0.5,0);var bm=new THREE.Mesh(new THREE.BoxGeometry(0.3,30,0.3),new THREE.MeshBasicMaterial({color:0xc4f8ff,transparent:true,opacity:0.4,blending:THREE.AdditiveBlending,depthWrite:false}));bm.position.y=15;rev.beacon.add(bm);rev.beacon.add((function(){var s=glow('150,240,255',2);s.position.y=1;return s})());
+  rev.happyghast=reveal(2.6,-1.6);var hg=new THREE.MeshStandardMaterial({color:0xf2f2f2,roughness:0.85,emissive:0x222233,emissiveIntensity:0.3});bx(rev.happyghast,1.6,1.6,1.6,hg,0,4.2,0);['0.5','0','-0.5'].forEach(function(o){bx(rev.happyghast,0.22,0.7,0.22,hg,+o,3.1,0.4)});var ef=new THREE.MeshStandardMaterial({color:0x223,emissive:0x88aaff,emissiveIntensity:0.6});bx(rev.happyghast,0.22,0.22,0.05,ef,-0.35,4.4,0.81,true);bx(rev.happyghast,0.22,0.22,0.05,ef,0.35,4.4,0.81,true);
+  state.world3d.unlocked.forEach(function(k){if(rev[k])rev[k].userData.t=1});
+  MED={unlock:function(k){if(rev[k])rev[k].userData.t=1}};
+  var controls=null;if(THREE.OrbitControls){controls=new THREE.OrbitControls(cam,renderer.domElement);controls.target.set(0,2.2,0);controls.enableDamping=true;controls.autoRotate=true;controls.autoRotateSpeed=0.7;controls.enableZoom=false;controls.enablePan=false;controls.maxPolarAngle=1.45}
+  var clock=new THREE.Clock();
+  function loop(){if(!document.body.contains(renderer.domElement)){return}requestAnimationFrame(loop);var t=clock.getElapsedTime();
+    var d=(Math.sin(t*0.06)*0.5+0.5);sun.intensity=0.15+d*1.8;hemi.intensity=0.16+d*0.4;scene.background.copy(nightBg).lerp(dayBg,d);scene.fog.color.copy(scene.background);
+    for(var i=0;i<revArr.length;i++){var g=revArr[i];g.userData.cur+=(g.userData.t-g.userData.cur)*0.12;g.scale.setScalar(Math.max(0.001,g.userData.cur));g.visible=g.userData.cur>0.02}
+    if(rev.happyghast.visible)rev.happyghast.position.y=Math.sin(t*1.2)*0.3;
+    sheep.position.x=2.4+Math.cos(t*0.4)*1.1;sheep.position.z=2.6+Math.sin(t*0.4)*1.1;sheep.rotation.y=-t*0.4;
+    if(controls)controls.update();else{cam.position.set(Math.cos(t*0.15)*15,10,Math.sin(t*0.15)*15);cam.lookAt(0,2,0)}
+    renderer.render(scene,cam)}
+  loop();
+}
+
+pickDaily(false);
+render();
+})();
+</script>
+</body>
+</html>
